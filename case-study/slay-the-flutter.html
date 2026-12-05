@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Case Study 02: Slay the Flutter | 강민권 Portfolio</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">본문 바로가기</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand">
+        <span class="brand-mark">KM</span>
+        <span>kang.dev</span>
+        <span class="brand-sub">/ case-study</span>
+      </a>
+      <nav aria-label="상세 페이지 메뉴">
+        <ul class="nav-links">
+          <li><a href="../index.html#home">Home</a></li>
+          <li><a href="../index.html#projects" class="active">Projects</a></li>
+          <li><a href="../index.html#engineering">Engineering</a></li>
+          <li><a href="../index.html#skills">Tech Stack</a></li>
+          <li><a href="../index.html#about">About</a></li>
+          <li><a href="../index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <a href="https://github.com/kang3019/slay-the-flutter" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm">GitHub ↗</a>
+        <button id="themeToggle" class="icon-btn" type="button" aria-label="테마 전환"></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="cs-hero">
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="../index.html">Home</a> <span>/</span>
+          <a href="../index.html#projects">Projects</a> <span>/</span>
+          <span>Slay the Flutter Case Study</span>
+        </div>
+        <div>
+          <span class="pill pill-accent">CASE STUDY 02 · CLEAN ARCHITECTURE &amp; TDD</span>
+          <span class="pill pill-mint" style="margin-left:6px;">446 Tests Passing · 0 Warnings</span>
+        </div>
+        <h1 class="cs-title">Slay the Flutter — 순수 Dart 도메인 분리와 CustomPaint DAG 맵을 적용한 덱빌딩 로그라이크</h1>
+        <p class="cs-subtitle">
+          복잡한 카드 전투 규칙·상태이상·12층 절차적 DAG 맵·세이브 슬롯을 Flutter 위젯으로부터 완전히 격리한 4계층 단방향 아키텍처로 설계하고,
+          5건의 ADR과 446개의 자동화 테스트로 품질을 검증한 프로젝트입니다.
+        </p>
+
+        <div class="hero-cta" style="margin-bottom:0;">
+          <a href="https://github.com/kang3019/slay-the-flutter" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">GitHub 저장소 ↗</a>
+          <a href="../index.html#projects" class="btn btn-ghost btn-sm">← 프로젝트 목록</a>
+        </div>
+
+        <div class="cs-meta-grid">
+          <div class="cs-meta-box"><span>ARCHITECTURE</span><strong>4-Layer 단방향 + Riverpod</strong></div>
+          <div class="cs-meta-box"><span>AUTOMATED TESTS</span><strong>446개 전량 통과 · analyze 경고 0건</strong></div>
+          <div class="cs-meta-box"><span>GAME SCOPE</span><strong>카드 30(60)종 · 유물 20종 · 12층 DAG</strong></div>
+          <div class="cs-meta-box"><span>DOCUMENTATION</span><strong>SPECS · Architecture · ADR 5건</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="container cs-layout">
+      <aside class="cs-toc" aria-label="사례 연구 목차">
+        <div class="cs-toc-title">CASE STUDY INDEX</div>
+        <ol>
+          <li><a href="#sec-overview">01. Overview &amp; Game Loop</a></li>
+          <li><a href="#sec-arch">02. 4-Layer Architecture</a></li>
+          <li><a href="#sec-tradeoff">03. ADR-0005 (CustomPaint)</a></li>
+          <li><a href="#sec-systems">04. Domain Systems Scope</a></li>
+          <li><a href="#sec-verify">05. 446 Tests &amp; Quality</a></li>
+          <li><a href="#sec-code">06. SSOT Pattern Code</a></li>
+          <li><a href="#sec-retro">07. Trade-offs &amp; Retro</a></li>
+        </ol>
+      </aside>
+
+      <div class="cs-content">
+        <article id="sec-overview" class="cs-section">
+          <div class="cs-section-num">01 / OVERVIEW &amp; PROBLEM</div>
+          <h2>게임 규칙이 UI와 뒤섞일 때 생기는 테스트 불가 문제 해결</h2>
+          <p>
+            덱빌딩 로그라이크는 에너지·드로우·셔플·소멸·취약(×1.5)/약화(×0.75)/독 상태이상·유물 패시브·12층 DAG 맵 제약 조건 등
+            수십 개의 상태 규칙이 얽혀 있습니다. 이를 위젯의 <code>setState()</code> 안에 구현하면
+            UI를 띄우지 않고는 데미지 공식이나 맵 제약 조건을 검증할 수 없고, 카드 1종 추가마다 회귀 버그가 발생합니다.
+          </p>
+          <p>
+            이를 해결하기 위해 <strong>Flutter 의존성이 전혀 없는 순수 Dart Domain 계층</strong>을 중심에 두고,
+            Riverpod Notifier(Application)와 위젯(Presentation)을 단방향으로 연결하는 4계층 구조를 설계했습니다.
+          </p>
+        </article>
+
+        <article id="sec-arch" class="cs-section">
+          <div class="cs-section-num">02 / 4-LAYER ARCHITECTURE</div>
+          <h2>역방향 임포트를 금지한 단방향 계층 설계</h2>
+          <div class="diagram-wrap">
+            <svg viewBox="0 0 800 180" fill="none" role="img" aria-label="Slay the Flutter 4계층 아키텍처 다이어그램">
+              <rect x="14" y="32" width="166" height="116" rx="12" fill="#18233A" stroke="#60A5FA" stroke-width="1.8"/>
+              <text x="97" y="60" text-anchor="middle" fill="#93C5FD" font-size="11.5" font-weight="800">PRESENTATION</text>
+              <text x="97" y="80" text-anchor="middle" fill="#F1F5F9" font-size="10.5">lib/presentation/</text>
+              <text x="97" y="102" text-anchor="middle" fill="#94A3B8" font-size="9.5">battle · map · shop</text>
+              <text x="97" y="118" text-anchor="middle" fill="#94A3B8" font-size="9.5">CustomPaint · Flame</text>
+              <text x="97" y="134" text-anchor="middle" fill="#64748B" font-size="9">상태 읽기 &amp; 이벤트 전달</text>
+
+              <path d="M182 90 H214" stroke="#60A5FA" stroke-width="2"/>
+              <polygon points="214,85 224,90 214,95" fill="#60A5FA"/>
+
+              <rect x="226" y="32" width="168" height="116" rx="12" fill="#231B45" stroke="#7C6CFF" stroke-width="1.8"/>
+              <text x="310" y="60" text-anchor="middle" fill="#C4B5FD" font-size="11.5" font-weight="800">APPLICATION</text>
+              <text x="310" y="80" text-anchor="middle" fill="#F1F5F9" font-size="10.5">lib/application/</text>
+              <text x="310" y="102" text-anchor="middle" fill="#94A3B8" font-size="9.5">Battle · Run Provider</text>
+              <text x="310" y="118" text-anchor="middle" fill="#94A3B8" font-size="9.5">Meta · SaveSlot Notifier</text>
+              <text x="310" y="134" text-anchor="middle" fill="#64748B" font-size="9">BuildContext 없이 단독 테스트</text>
+
+              <path d="M396 90 H428" stroke="#7C6CFF" stroke-width="2"/>
+              <polygon points="428,85 438,90 428,95" fill="#7C6CFF"/>
+
+              <rect x="440" y="20" width="174" height="140" rx="12" fill="#0E2C24" stroke="#10E5A0" stroke-width="2"/>
+              <text x="527" y="48" text-anchor="middle" fill="#34D399" font-size="12" font-weight="800">DOMAIN (Pure Dart)</text>
+              <text x="527" y="68" text-anchor="middle" fill="#F1F5F9" font-size="10.5">lib/domain/</text>
+              <text x="527" y="90" text-anchor="middle" fill="#A7F3D0" font-size="9.5">BattleEngine · Deck</text>
+              <text x="527" y="106" text-anchor="middle" fill="#A7F3D0" font-size="9.5">MapGenerator (12-Floor DAG)</text>
+              <text x="527" y="122" text-anchor="middle" fill="#A7F3D0" font-size="9.5">Card · Relic · StatusEffect</text>
+              <text x="527" y="142" text-anchor="middle" fill="#6EE7B7" font-size="9" font-weight="700">Zero Flutter Import</text>
+
+              <path d="M648 90 H626" stroke="#F59E0B" stroke-width="2"/>
+              <polygon points="626,85 616,90 626,95" fill="#F59E0B"/>
+
+              <rect x="650" y="32" width="136" height="116" rx="12" fill="#2A1E12" stroke="#F59E0B" stroke-width="1.6"/>
+              <text x="718" y="60" text-anchor="middle" fill="#FCD34D" font-size="11.5" font-weight="800">DATA</text>
+              <text x="718" y="80" text-anchor="middle" fill="#F1F5F9" font-size="10.5">lib/data/</text>
+              <text x="718" y="102" text-anchor="middle" fill="#94A3B8" font-size="9.5">LocalStorage</text>
+              <text x="718" y="118" text-anchor="middle" fill="#94A3B8" font-size="9.5">SharedPreferences</text>
+              <text x="718" y="134" text-anchor="middle" fill="#64748B" font-size="9">JSON 직렬화 (슬롯 3개)</text>
+            </svg>
+          </div>
+        </article>
+
+        <article id="sec-tradeoff" class="cs-section">
+          <div class="cs-section-num">03 / ARCHITECTURAL DECISION (ADR-0005)</div>
+          <h2>DAG 던전 맵 렌더링 전략 — 왜 CustomPaint를 채택했는가?</h2>
+          <table class="data-table">
+            <thead>
+              <tr><th>검토 대안</th><th>핵심 문제점</th><th>판단</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>대안 A:</strong> Row/Column + Stack 위젯</td><td>대각선 경로선 렌더링 불가, GlobalKey 좌표 역추적 시 탭 히트 테스트 오차 발생</td><td>기각</td></tr>
+              <tr><td><strong>대안 B:</strong> <code>graphview</code> 외부 패키지</td><td>기능의 5% 미만 사용에 비해 의존성 비대화 및 상태별 글로우/링 커스터마이징 제약</td><td>기각</td></tr>
+              <tr><td><strong>최종 채택:</strong> <code>CustomPaint</code> + <code>computeNodePositions</code> SSOT</td><td>Painter와 GestureDetector가 동일 순수 함수를 공유해 <strong>그려지는 위치 = 탭 인식 위치</strong> 100% 보장</td><td><strong>Accepted</strong></td></tr>
+            </tbody>
+          </table>
+        </article>
+
+        <article id="sec-systems" class="cs-section">
+          <div class="cs-section-num">04 / DOMAIN SYSTEMS SCOPE</div>
+          <h2>구현 완료된 게임 도메인 시스템</h2>
+          <div class="two-col">
+            <div class="info-panel">
+              <h3>전투 · 카드 · 유물 엔진</h3>
+              <ul>
+                <li>에너지 3 / 드로우 5 / 방어도·소멸·복사·X비용 전투 상태 머신</li>
+                <li>카드 30종 (강화 업그레이드 포함 60종) + 카드 도감 화면</li>
+                <li>몬스터 5종 고유 패턴 (슬라임~철갑골렘 보스) &amp; 상태이상 3종(취약·약화·독)</li>
+                <li>유물 20종 패시브 효과 (전투 시작·턴 종료·부활·힘 버프)</li>
+              </ul>
+            </div>
+            <div class="info-panel">
+              <h3>절차적 맵 · 메타 진행 · 영속성</h3>
+              <ul>
+                <li>12층 절차적 DAG 맵 생성기 (교차 없는 연결, Elite·Shop 최소 보장)</li>
+                <li>7종 노드(Monster·Elite·Boss·Rest·Shop·Treasure·Event) &amp; 이벤트 10종</li>
+                <li>런 종료 후 XP 정산 → 레벨 10 상한 · 10단계 영구 해금</li>
+                <li><code>SharedPreferences</code> JSON 직렬화 세이브 슬롯 3개(저장·로드·삭제)</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <article id="sec-verify" class="cs-section">
+          <div class="cs-section-num">05 / VERIFICATION &amp; AUTOMATED TESTS</div>
+          <h2>계층 미러링 테스트 스위트 — 446개 전량 통과 &amp; 경고 0건</h2>
+          <table class="data-table">
+            <thead>
+              <tr><th>테스트 계층</th><th>주요 검증 파일</th><th>검증 범위</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><code>test/domain/</code></td><td><code>battle_engine_test</code>, <code>map_generator_test</code>, <code>deck_test</code>, <code>relic_test</code>, <code>save_slot_test</code> 등 11종</td><td>데미지·상태이상, DAG 5대 제약, 20종 유물 효과, JSON 왕복 직렬화</td></tr>
+              <tr><td><code>test/application/</code></td><td><code>battle_provider_test</code>, <code>run_provider_test</code>, <code>meta_progress_provider_test</code>, <code>save_slot_provider_test</code></td><td>BuildContext 없이 Riverpod Notifier 상태 전이 단독 검증</td></tr>
+              <tr><td><code>test/data/</code> &amp; Widget</td><td><code>local_storage_test</code>, <code>widget_test</code></td><td>스토리지 입출력 및 정적 분석 <code>flutter analyze</code> 0 warnings 확인</td></tr>
+            </tbody>
+          </table>
+        </article>
+
+        <article id="sec-code" class="cs-section">
+          <div class="cs-section-num">06 / CORE CODE PATTERN</div>
+          <h2>Painter와 GestureDetector 좌표 공유 (SSOT 패턴 · ADR-0005)</h2>
+          <pre class="code-block">// 순수 함수로 노드 좌표를 계산해 Painter와 탭 히트 테스트가 동일 좌표를 참조
+Map&lt;String, Offset&gt; computeNodePositions(List&lt;MapNode&gt; nodes, Size size) { ... }
+
+class MapPainter extends CustomPainter {
+  @override
+  void paint(Canvas canvas, Size size) {
+    final positions = computeNodePositions(nodes, size); // ① 좌표 계산
+    _drawAllPaths(canvas, positions, ...);               // ② 경로 선 (하위 레이어)
+    _drawNodes(canvas, positions, ...);                  // ③ 노드 원·아이콘 (상위 레이어)
+  }
+}
+
+void _onTap(TapUpDetails details, Size canvasSize) {
+  final positions = computeNodePositions(nodes, canvasSize); // Painter와 동일 SSOT
+  for (final entry in positions.entries) {
+    if ((entry.value - details.localPosition).distance &lt;= hitRadius) {
+      moveToNode(entry.key);
+    }
+  }
+}</pre>
+        </article>
+
+        <article id="sec-retro" class="cs-section">
+          <div class="cs-section-num">07 / TRADE-OFFS &amp; RETROSPECTIVE</div>
+          <h2>트레이드오프 인식과 향후 보완점</h2>
+          <p>
+            <code>CustomPaint</code> 채택으로 정교한 DAG 렌더링과 순수 함수 단위 테스트 가능성을 확보했으나,
+            Canvas 내부 요소는 기본 스크린 리더(접근성)와 Flutter DevTools 위젯 Inspector에서 직접 탐색되지 않는 트레이드오프가 있습니다.
+            이를 <code>Semantics</code> 래핑과 명확한 <code>shouldRepaint</code> 조건 구현으로 보완하며,
+            향후 Act 2 확장 및 클라우드 세이브 동기화를 고려한 Data 계층 인터페이스 추상화를 확장할 수 있습니다.
+          </p>
+        </article>
+
+        <div class="cs-nav-footer">
+          <a href="coachfit.html" class="btn btn-ghost">← 이전 사례: CoachFit</a>
+          <a href="campusrun.html" class="btn btn-primary">다음 사례: 지각 5분전 (CampusRun) →</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© 2026 Kang Min-gwon (강민권 · 2022136043). Slay the Flutter Case Study.</div>
+      <div><a href="../index.html">포트폴리오 메인으로 돌아가기</a></div>
+    </div>
+  </footer>
+  <script src="../app.js"></script>
+</body>
+</html>
