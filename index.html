@@ -21,15 +21,15 @@
         <span class="brand-sub">/ 2026</span>
       </a>
 
-      <nav aria-label="주요 메뉴">
+      <nav class="nav-pill-wrap" aria-label="주요 메뉴">
         <ul class="nav-links">
           <li><a href="#home" class="active">Home</a></li>
           <li><a href="#projects">Projects</a></li>
           <li><a href="#engineering">Engineering</a></li>
           <li><a href="#skills">Tech Stack</a></li>
           <li><a href="#about">About</a></li>
-          <li><a href="#contact">Contact</a></li>
         </ul>
+        <a href="#contact" class="nav-contact-cta">CONTACT ↗</a>
       </nav>
 
       <div class="header-actions">
@@ -56,17 +56,21 @@
   <main id="main-content">
     <!-- ======================== 01. HOME / HERO ======================== -->
     <section id="home" class="hero">
-      <div class="container hero-grid">
-        <div>
-          <div class="hero-eyebrow">
-            <span class="status-dot" aria-hidden="true"></span>
-            FULL-STACK &amp; BACKEND SYSTEMS · 신구대학교 컴퓨터소프트웨어과
-          </div>
+      <div class="scroll-rail" aria-hidden="true">SCROLL TO EXPLORE</div>
+      <div class="container">
+        <div class="editorial-meta-bar">
+          <span class="meta-live"><span class="status-dot" aria-hidden="true"></span>KANG MIN-GWON / FULL-STACK &amp; BACKEND SYSTEMS</span>
+          <span>SHINGU UNIV. · KR / 2026</span>
+        </div>
 
-          <h1 class="hero-title">
-            복잡한 사용자 흐름과<br />
-            AI·서버 시스템을 <span class="highlight">검증 가능한<br />아키텍처</span>로 구현합니다
-          </h1>
+        <div class="hero-grid">
+          <div>
+            <p class="editorial-display"><strong>SYSTEMS.</strong> ARCHITECTURE. BUILT TO SHIP.</p>
+
+            <h1 class="hero-title">
+              복잡한 사용자 흐름과<br />
+              AI·서버 시스템을 <span class="highlight">검증 가능한<br />아키텍처</span>로 구현합니다
+            </h1>
 
           <p class="hero-lead">
             안녕하세요, 개발자 <strong>강민권</strong>입니다. <strong>FastAPI 백엔드</strong>와 <strong>Flutter·Unity 클라이언트</strong>를 아우르며,
@@ -207,6 +211,7 @@ Ranking: Local TOP 5 + Firebase Leaderboard Setup</pre>
             </div>
           </div>
         </aside>
+        </div>
       </div>
     </section>
 
@@ -281,6 +286,7 @@ Ranking: Local TOP 5 + Firebase Leaderboard Setup</pre>
 
               <div class="project-actions">
                 <a href="case-study/coachfit.html" class="btn btn-primary btn-sm">Case Study 상세 →</a>
+                <button type="button" class="btn btn-secondary btn-sm preview-btn" data-preview="coachfit">요약 미리보기</button>
                 <a href="https://github.com/kang3019/coach-fit" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm">GitHub ↗</a>
               </div>
             </div>
@@ -342,6 +348,7 @@ Ranking: Local TOP 5 + Firebase Leaderboard Setup</pre>
 
               <div class="project-actions">
                 <a href="case-study/slay-the-flutter.html" class="btn btn-primary btn-sm">Case Study 상세 →</a>
+                <button type="button" class="btn btn-secondary btn-sm preview-btn" data-preview="slay">요약 미리보기</button>
                 <a href="https://github.com/kang3019/slay-the-flutter" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm">GitHub ↗</a>
               </div>
             </div>
@@ -399,6 +406,7 @@ Ranking: Local TOP 5 + Firebase Leaderboard Setup</pre>
 
               <div class="project-actions">
                 <a href="case-study/campusrun.html" class="btn btn-primary btn-sm">Case Study 상세 →</a>
+                <button type="button" class="btn btn-secondary btn-sm preview-btn" data-preview="campus">요약 미리보기</button>
                 <a href="https://github.com/kang3019/CampusRun" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm">GitHub ↗</a>
               </div>
             </div>
@@ -635,8 +643,66 @@ Ranking: Local TOP 5 + Firebase Leaderboard Setup</pre>
           </div>
         </div>
 
+        <!-- Interactive Fanned Skill Card Deck (inspired by kimsohea.github.io) -->
+        <div class="card-deck-stage">
+          <div class="deck-header">
+            <strong style="font-size:14px;">Interactive Skill Deck — 카드를 클릭하면 아래 프로젝트 적용 근거가 강조됩니다</strong>
+            <span>06 CORE DOMAINS · CLICK OR HOVER</span>
+          </div>
+          <div class="skill-deck" role="tablist" aria-label="기술 스택 카드 덱">
+            <button type="button" class="deck-card active" data-stack-target="stack-backend" style="--rot:-11deg; --ty:16px;">
+              <div class="deck-card-top"><span>01</span><span>♠</span></div>
+              <div>
+                <div class="deck-card-title">FastAPI</div>
+                <div class="deck-card-sub">Python · Pydantic v2 · REST</div>
+              </div>
+              <div class="deck-card-foot">CoachFit :8000</div>
+            </button>
+            <button type="button" class="deck-card" data-stack-target="stack-db" style="--rot:-6deg; --ty:6px;">
+              <div class="deck-card-top"><span>02</span><span>♦</span></div>
+              <div>
+                <div class="deck-card-title">PostgreSQL</div>
+                <div class="deck-card-sub">SQLAlchemy · Multi-tenant</div>
+              </div>
+              <div class="deck-card-foot">4-Table ERD</div>
+            </button>
+            <button type="button" class="deck-card" data-stack-target="stack-mobile" style="--rot:-2deg; --ty:0px;">
+              <div class="deck-card-top"><span>03</span><span>♣</span></div>
+              <div>
+                <div class="deck-card-title">Flutter</div>
+                <div class="deck-card-sub">Dart · Riverpod · Canvas</div>
+              </div>
+              <div class="deck-card-foot">446 Tests Pass</div>
+            </button>
+            <button type="button" class="deck-card" data-stack-target="stack-ai" style="--rot:2deg; --ty:0px;">
+              <div class="deck-card-top"><span>04</span><span>♥</span></div>
+              <div>
+                <div class="deck-card-title">Bedrock &amp; MCP</div>
+                <div class="deck-card-sub">Multi-LLM · FastMCP</div>
+              </div>
+              <div class="deck-card-foot">15ms Fallback</div>
+            </button>
+            <button type="button" class="deck-card" data-stack-target="stack-game" style="--rot:6deg; --ty:6px;">
+              <div class="deck-card-top"><span>05</span><span>♠</span></div>
+              <div>
+                <div class="deck-card-title">Unity 6</div>
+                <div class="deck-card-sub">C# · URP · Object Pool</div>
+              </div>
+              <div class="deck-card-foot">120fps Exhibition</div>
+            </button>
+            <button type="button" class="deck-card" data-stack-target="stack-devops" style="--rot:11deg; --ty:16px;">
+              <div class="deck-card-top"><span>06</span><span>♦</span></div>
+              <div>
+                <div class="deck-card-title">AWS &amp; CI/CD</div>
+                <div class="deck-card-sub">EC2 · GitHub Actions</div>
+              </div>
+              <div class="deck-card-foot">OpenSSH Auto</div>
+            </button>
+          </div>
+        </div>
+
         <div class="stack-grid">
-          <div class="stack-row">
+          <div id="stack-backend" class="stack-row is-highlighted">
             <div class="stack-cat">BACKEND &amp; API</div>
             <div class="stack-tech">Python · FastAPI · Pydantic v2</div>
             <div class="stack-evidence">
@@ -645,7 +711,7 @@ Ranking: Local TOP 5 + Firebase Leaderboard Setup</pre>
             </div>
           </div>
 
-          <div class="stack-row">
+          <div id="stack-db" class="stack-row">
             <div class="stack-cat">DATABASE &amp; ORM</div>
             <div class="stack-tech">PostgreSQL · SQLite · SQLAlchemy · JDBC</div>
             <div class="stack-evidence">
@@ -653,7 +719,7 @@ Ranking: Local TOP 5 + Firebase Leaderboard Setup</pre>
             </div>
           </div>
 
-          <div class="stack-row">
+          <div id="stack-mobile" class="stack-row">
             <div class="stack-cat">MOBILE &amp; FRONTEND</div>
             <div class="stack-tech">Flutter 3.x · Dart · Riverpod · CustomPaint</div>
             <div class="stack-evidence">
@@ -661,7 +727,7 @@ Ranking: Local TOP 5 + Firebase Leaderboard Setup</pre>
             </div>
           </div>
 
-          <div class="stack-row">
+          <div id="stack-ai" class="stack-row">
             <div class="stack-cat">AI &amp; AGENT</div>
             <div class="stack-tech">AWS Bedrock · FastMCP · PyMuPDF</div>
             <div class="stack-evidence">
@@ -669,7 +735,7 @@ Ranking: Local TOP 5 + Firebase Leaderboard Setup</pre>
             </div>
           </div>
 
-          <div class="stack-row">
+          <div id="stack-game" class="stack-row">
             <div class="stack-cat">GAME &amp; GRAPHICS</div>
             <div class="stack-tech">Unity 6 · C# · URP · New Input System</div>
             <div class="stack-evidence">
@@ -677,7 +743,7 @@ Ranking: Local TOP 5 + Firebase Leaderboard Setup</pre>
             </div>
           </div>
 
-          <div class="stack-row">
+          <div id="stack-devops" class="stack-row">
             <div class="stack-cat">DEVOPS &amp; QUALITY</div>
             <div class="stack-tech">AWS EC2 · GitHub Actions · pytest · flutter_test</div>
             <div class="stack-evidence">
@@ -819,6 +885,24 @@ Ranking: Local TOP 5 + Firebase Leaderboard Setup</pre>
       <div>Verified facts only · Responsive &amp; Keyboard Accessible</div>
     </div>
   </footer>
+
+  <!-- Quick Preview Modal (inspired by jungjooo.github.io) -->
+  <div id="previewModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-dialog">
+      <div class="modal-head">
+        <div>
+          <span id="modalBadge" class="pill pill-mint">CASE STUDY PREVIEW</span>
+          <h3 id="modalTitle">프로젝트 요약</h3>
+        </div>
+        <button id="modalCloseBtn" class="icon-btn" type="button" aria-label="미리보기 닫기">✕</button>
+      </div>
+      <div id="modalContent" class="modal-body-grid"></div>
+      <div style="display:flex; gap:10px; justify-content:flex-end; flex-wrap:wrap;">
+        <a id="modalGithubLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm">GitHub 저장소 ↗</a>
+        <a id="modalDetailLink" href="#" class="btn btn-primary btn-sm">10단계 Case Study 전문 보기 →</a>
+      </div>
+    </div>
+  </div>
 
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
   <script src="app.js"></script>
