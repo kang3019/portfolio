@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>강민권 | Full-Stack &amp; Systems Developer Portfolio</title>
-  <meta name="description" content="복잡한 사용자 흐름과 AI·서버 시스템을 검증 가능한 아키텍처로 구현하는 개발자 강민권의 포트폴리오입니다. CoachFit, Slay the Flutter, CampusRun Case Study." />
+  <title>강민권 (Kang Min Gwon) — Full-Stack &amp; Systems Developer</title>
+  <meta name="description" content="화면에서 서버까지 직접 설계하고 검증하는 개발자 강민권의 포트폴리오. CoachFit, Slay the Flutter, 지각 5분전 실제 구동 영상 및 Case Study." />
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
   <link rel="stylesheet" href="styles.css" />
@@ -12,31 +12,30 @@
 <body>
   <a href="#main-content" class="skip-link">본문 바로가기</a>
 
-  <!-- ======================== Header (6 Core Menus) ======================== -->
+  <!-- ======================== Minimal Top Navigation ======================== -->
   <header class="site-header">
     <div class="container header-inner">
       <a href="#home" class="brand" aria-label="강민권 포트폴리오 홈">
-        <span class="brand-mark">KM</span>
-        <span>kang.dev</span>
-        <span class="brand-sub">/ 2026</span>
+        <span class="brand-mono">KM</span>
+        <span>Kang Min Gwon</span>
       </a>
 
-      <nav class="nav-pill-wrap" aria-label="주요 메뉴">
+      <nav aria-label="주요 메뉴">
         <ul class="nav-links">
           <li><a href="#home" class="active">Home</a></li>
           <li><a href="#projects">Projects</a></li>
           <li><a href="#engineering">Engineering</a></li>
-          <li><a href="#skills">Tech Stack</a></li>
+          <li><a href="#skills">Skills</a></li>
           <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
         </ul>
-        <a href="#contact" class="nav-contact-cta">CONTACT ↗</a>
       </nav>
 
       <div class="header-actions">
-        <a href="assets/2022136043_강민권_개발자_포트폴리오_기말과제.pdf" class="btn btn-ghost btn-sm" download>PDF 자료</a>
         <button id="themeToggle" class="icon-btn" type="button" aria-label="테마 전환"></button>
+        <a href="assets/2022136043_강민권_개발자_포트폴리오_기말과제.pdf" class="btn btn-primary btn-sm" download>PDF 자료</a>
         <button id="mobileMenuBtn" class="icon-btn mobile-menu-btn" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mobileDrawer">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
         </button>
       </div>
     </div>
@@ -45,832 +44,617 @@
   <div id="mobileDrawer" class="mobile-drawer" role="dialog" aria-label="모바일 메뉴">
     <ul>
       <li><a href="#home">Home</a></li>
-      <li><a href="#projects">Projects (Case Studies)</a></li>
-      <li><a href="#engineering">Engineering Deep-Dive</a></li>
-      <li><a href="#skills">Tech Stack</a></li>
+      <li><a href="#projects">Projects (실제 구동 데모)</a></li>
+      <li><a href="#engineering">Engineering</a></li>
+      <li><a href="#skills">Skills</a></li>
       <li><a href="#about">About</a></li>
       <li><a href="#contact">Contact</a></li>
+      <li><a href="assets/2022136043_강민권_개발자_포트폴리오_기말과제.pdf" download>포트폴리오 PDF 다운로드 ↓</a></li>
     </ul>
   </div>
 
   <main id="main-content">
-    <!-- ======================== 01. HOME / HERO ======================== -->
+    <!-- ======================== 01. HERO ======================== -->
     <section id="home" class="hero">
-      <div class="scroll-rail" aria-hidden="true">SCROLL TO EXPLORE</div>
       <div class="container">
-        <div class="editorial-meta-bar">
-          <span class="meta-live"><span class="status-dot" aria-hidden="true"></span>KANG MIN-GWON / FULL-STACK &amp; BACKEND SYSTEMS</span>
-          <span>SHINGU UNIV. · KR / 2026</span>
-        </div>
-
         <div class="hero-grid">
           <div>
-            <p class="editorial-display"><strong>SYSTEMS.</strong> ARCHITECTURE. BUILT TO SHIP.</p>
-
-            <h1 class="hero-title">
-              복잡한 사용자 흐름과<br />
-              AI·서버 시스템을 <span class="highlight">검증 가능한<br />아키텍처</span>로 구현합니다
-            </h1>
-
-          <p class="hero-lead">
-            안녕하세요, 개발자 <strong>강민권</strong>입니다. <strong>FastAPI 백엔드</strong>와 <strong>Flutter·Unity 클라이언트</strong>를 아우르며,
-            오버엔지니어링을 덜어내는 아키텍처 의사결정(ADR), 자동화 테스트, 그리고 장애 상황에서도 멈추지 않는 폴백 설계를 코드로 증명합니다.
-          </p>
-
-          <div class="hero-stack-row" aria-label="핵심 기술 키워드">
-            <span class="pill pill-mint">Python · FastAPI</span>
-            <span class="pill pill-accent">Flutter · Riverpod</span>
-            <span class="pill pill-neutral">PostgreSQL · SQLAlchemy</span>
-            <span class="pill pill-neutral">AWS EC2 · Bedrock</span>
-            <span class="pill pill-neutral">Unity 6 · C#</span>
-          </div>
-
-          <div class="hero-cta">
-            <a href="#projects" class="btn btn-primary">대표 프로젝트 보기 →</a>
-            <a href="https://github.com/kang3019" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">GitHub ↗</a>
-            <a href="assets/2022136043_강민권_개발자_포트폴리오_기말과제.pdf" class="btn btn-ghost" download>포트폴리오 PDF ↓</a>
-          </div>
-
-          <div class="hero-metrics" aria-label="검증된 핵심 지표">
-            <div class="metric-box">
-              <div class="metric-val">KAICTS <span>2026</span></div>
-              <div class="metric-lbl">학술대회 구두발표(Oral) 논문</div>
+            <div class="status-pill">
+              <span class="status-dot" aria-hidden="true"></span>
+              신구대학교 컴퓨터소프트웨어과 · 2026 포트폴리오
             </div>
-            <div class="metric-box">
-              <div class="metric-val">446 <span>Tests</span></div>
-              <div class="metric-lbl">Slay the Flutter 전량 통과 · 경고 0건</div>
-            </div>
-            <div class="metric-box">
-              <div class="metric-val">122 <span>Commits</span></div>
-              <div class="metric-lbl">CoachFit PR 96건 · AWS 자동 배포</div>
+
+            <h1 class="hero-name">강민권</h1>
+            <p class="hero-role">Full-Stack &amp; Systems Developer</p>
+
+            <p class="hero-statement">화면에서 서버까지, 직접 쓰고 검증할 수 있는 제품을 만듭니다.</p>
+            <p class="hero-desc">
+              FastAPI 백엔드부터 Flutter 모바일 앱, Unity 3D 게임까지 폭넓게 구현해 왔습니다.
+              기술을 나열하기보다 설계 결정의 이유(ADR), 자동화 테스트, 그리고 실제 배포 화면으로 실력을 설명합니다.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#projects" class="btn btn-primary">프로젝트 구동 보기 ↓</a>
+              <a href="https://github.com/kang3019" target="_blank" rel="noopener noreferrer" class="btn btn-outline">GitHub ↗</a>
+              <span class="hero-location">Seongnam, Korea</span>
             </div>
           </div>
+
+          <aside class="editor-card" aria-label="개발자 요약 프로필">
+            <div class="editor-head">
+              <div class="dots" aria-hidden="true"><span></span><span></span><span></span></div>
+              <span class="editor-filename">profile.ts</span>
+            </div>
+            <pre class="editor-body"><span class="ln">1</span><span class="tok-kw">const</span> <span class="tok-var">developer</span> = {
+<span class="ln">2</span>  <span class="tok-key">name</span>: <span class="tok-str">'강민권 (Kang Min Gwon)'</span>,
+<span class="ln">3</span>  <span class="tok-key">major</span>: <span class="tok-str">'신구대 컴퓨터소프트웨어과'</span>,
+<span class="ln">4</span>  <span class="tok-key">stack</span>: [<span class="tok-str">'FastAPI'</span>, <span class="tok-str">'Flutter'</span>, <span class="tok-str">'Unity 6'</span>, <span class="tok-str">'AWS'</span>],
+<span class="ln">5</span>  <span class="tok-key">proof</span>: {
+<span class="ln">6</span>    <span class="tok-key">paper</span>: <span class="tok-str">'KAICTS 2026 구두발표 (Oral)'</span>,
+<span class="ln">7</span>    <span class="tok-key">tests</span>: <span class="tok-str">'446 passed · 0 warnings'</span>,
+<span class="ln">8</span>    <span class="tok-key">commits</span>: <span class="tok-num">122</span>, <span class="tok-cmt">// CoachFit PR 96건 참여</span>
+<span class="ln">9</span>  },
+<span class="ln">10</span>};</pre>
+          </aside>
         </div>
 
-        <!-- Interactive Architecture Evidence Card -->
-        <aside class="spec-panel" aria-label="대표 프로젝트 핵심 증거 미리보기">
-          <div class="spec-bar">
-            <div class="window-dots" aria-hidden="true"><span></span><span></span><span></span></div>
-            <div class="spec-tabs" role="tablist" aria-label="대표 프로젝트 요약 전환">
-              <button class="spec-tab" role="tab" aria-selected="true" aria-controls="pane-coachfit" id="tab-coachfit">CoachFit</button>
-              <button class="spec-tab" role="tab" aria-selected="false" aria-controls="pane-slay" id="tab-slay">Slay</button>
-              <button class="spec-tab" role="tab" aria-selected="false" aria-controls="pane-campus" id="tab-campus">CampusRun</button>
-            </div>
-          </div>
-
-          <div class="spec-body">
-            <!-- Pane 1: CoachFit -->
-            <div id="pane-coachfit" class="spec-pane active" role="tabpanel" aria-labelledby="tab-coachfit">
-              <div class="spec-code-head">
-                <span class="spec-project-name">CASE 01 // HYBRID AI &amp; SINGLE BACKEND</span>
-                <span class="pill pill-mint">KAICTS Oral</span>
-              </div>
-              <div class="spec-kv-list">
-                <div class="spec-kv">
-                  <span class="spec-k">Decision</span>
-                  <span class="spec-v">Java+Python 이원화 → FastAPI 단일 통합 (ADR-0004)</span>
-                </div>
-                <div class="spec-kv">
-                  <span class="spec-k">Guard</span>
-                  <span class="spec-v">AiRateLimiter(10/분·100/일·300/서버) + SHA-256 캐시</span>
-                </div>
-                <div class="spec-kv">
-                  <span class="spec-k">Fallback</span>
-                  <span class="spec-v">API 장애 시 HTTP 500 없이 15ms 이내 규칙 기반 응답</span>
-                </div>
-              </div>
-              <pre class="spec-proof-box"><span class="c-muted"># AWS Bedrock 라우팅 + 비용 보호 파이프라인</span>
-<span class="c-mint">POST</span> /api/v1/coaching/generate  <span class="c-accent">→ Claude 3.5 Haiku</span>
-<span class="c-mint">POST</span> /api/v1/ai/chat            <span class="c-accent">→ Claude 3.5 Sonnet</span>
-<span class="c-muted">Guard:</span> Lock-safe SlidingWindow + SHA-256 Fingerprint
-<span class="c-muted">Deploy:</span> GitHub Actions → OpenSSH → EC2 t2.micro (1GB)</pre>
-              <div class="spec-footer">
-                <span>2인 팀 · 강민권 122커밋 / PR 96건</span>
-                <a href="case-study/coachfit.html">Case Study 전문 →</a>
-              </div>
-            </div>
-
-            <!-- Pane 2: Slay the Flutter -->
-            <div id="pane-slay" class="spec-pane" role="tabpanel" aria-labelledby="tab-slay">
-              <div class="spec-code-head">
-                <span class="spec-project-name">CASE 02 // 4-LAYER ARCHITECTURE &amp; TDD</span>
-                <span class="pill pill-accent">446 Passed</span>
-              </div>
-              <div class="spec-kv-list">
-                <div class="spec-kv">
-                  <span class="spec-k">Structure</span>
-                  <span class="spec-v">Presentation → Application → Domain ← Data 단방향</span>
-                </div>
-                <div class="spec-kv">
-                  <span class="spec-k">Decision</span>
-                  <span class="spec-v">CustomPaint + computeNodePositions SSOT (ADR-0005)</span>
-                </div>
-                <div class="spec-kv">
-                  <span class="spec-k">Quality</span>
-                  <span class="spec-v">flutter test 446개 전량 통과 · analyze 경고 0건</span>
-                </div>
-              </div>
-              <pre class="spec-proof-box"><span class="c-muted">// Pure Dart Domain (Zero Flutter Import)</span>
-<span class="c-accent">computeNodePositions</span>(nodes, size) <span class="c-muted">// Painter &amp; Tap SSOT</span>
-<span class="c-mint">✓</span> 30 Cards (60 Upgraded) · 20 Relics · 12-Floor DAG
-<span class="c-mint">✓</span> ADR 0001~0005 아키텍처 의사결정 전량 문서화</pre>
-              <div class="spec-footer">
-                <span>Flutter 3.x · Riverpod · CustomPaint</span>
-                <a href="case-study/slay-the-flutter.html">Case Study 전문 →</a>
-              </div>
-            </div>
-
-            <!-- Pane 3: CampusRun -->
-            <div id="pane-campus" class="spec-pane" role="tabpanel" aria-labelledby="tab-campus">
-              <div class="spec-code-head">
-                <span class="spec-project-name">CASE 03 // UNITY 6 CORE &amp; EXHIBITION</span>
-                <span class="pill pill-coral">10/16 전시</span>
-              </div>
-              <div class="spec-kv-list">
-                <div class="spec-kv">
-                  <span class="spec-k">My Role</span>
-                  <span class="spec-v">4인 팀 메인 개발자(Core) · 그리드 이동·레인 스폰·랭킹</span>
-                </div>
-                <div class="spec-kv">
-                  <span class="spec-k">Systems</span>
-                  <span class="spec-v">Event-Driven(GameEvents) + Vehicle/Track Object Pool</span>
-                </div>
-                <div class="spec-kv">
-                  <span class="spec-k">Target</span>
-                  <span class="spec-v">축제 부스 1분 플레이 회전율 · 120fps 타깃 최적화</span>
-                </div>
-              </div>
-              <pre class="spec-proof-box"><span class="c-muted">// Unity 6 (6000.6.0f1) · URP · New Input System</span>
-GridPlayerController <span class="c-mint">→</span> 1x1 Hop + Procedural LaneManager
-Obstacles: 6종 (킥보드·셔틀·널판지·지상철·지각생·매의눈)
-Ranking: Local TOP 5 + Firebase Leaderboard Setup</pre>
-              <div class="spec-footer">
-                <span>신구대 소프트웨어학과 축제 부스 전시작</span>
-                <a href="case-study/campusrun.html">Case Study 전문 →</a>
-              </div>
-            </div>
-          </div>
-        </aside>
-        </div>
+        <div class="scroll-hint" aria-hidden="true">SCROLL</div>
       </div>
     </section>
 
-    <!-- ======================== 02. PROJECTS ======================== -->
-    <section id="projects">
+    <!-- ======================== 02. PROJECTS (Real Running Demos) ======================== -->
+    <section id="projects" class="band">
       <div class="container">
-        <div class="section-header">
-          <div>
-            <div class="section-kicker">02 / SELECTED WORK</div>
-            <h2 class="section-title">문제 해결 중심의 대표 프로젝트 3선</h2>
-            <p class="section-desc">
-              단순 기능 나열 대신 각 프로젝트의 핵심 문제, 본인 담당 범위, 아키텍처 의사결정, 그리고 검증 근거를 구조화했습니다.
-              각 카드의 <strong>Case Study 상세</strong>에서 아키텍처 도식·ERD·API 계약·트러블슈팅을 확인할 수 있습니다.
-            </p>
-          </div>
+        <div class="sec-head">
+          <div class="sec-num">01 / SELECTED PROJECTS</div>
+          <h2 class="sec-title">직접 만들고 실행까지 검증한 프로젝트</h2>
+          <p class="sec-desc">
+            각 프로젝트의 실제 구동 영상과 핵심 화면을 바로 확인할 수 있습니다. 탭을 눌러 주요 화면을 전환하거나 이미지를 클릭해 크게 볼 수 있습니다.
+          </p>
         </div>
 
-        <!-- Primary 3 Featured Case Studies -->
-        <div class="featured-grid">
-          <!-- Project 01: CoachFit -->
-          <article class="project-card">
-            <div class="project-visual v-coachfit">
-              <div class="visual-top">
-                <span class="visual-badge">CASE 01 · FULL-STACK / AI</span>
-                <span class="pill pill-mint">KAICTS 2026</span>
+        <div class="showcase-list">
+          <!-- ==================== PROJECT 01: CoachFit ==================== -->
+          <article class="showcase" data-showcase="coachfit">
+            <div class="showcase-media">
+              <div class="media-stage">
+                <div class="media-viewport">
+                  <div class="media-pane active" data-pane="video">
+                    <video src="assets/media/coachfit-demo.mp4" poster="assets/media/coachfit_poster.jpg" autoplay muted loop playsinline controls preload="metadata" aria-label="CoachFit 실제 앱 구동 영상"></video>
+                  </div>
+                  <div class="media-pane" data-pane="home">
+                    <div class="phone-pair">
+                      <img src="assets/media/coachfit_home.jpg" alt="CoachFit 홈 대시보드 및 3D 근육 해부도 화면" class="phone-shot zoomable" loading="lazy" />
+                      <img src="assets/media/coachfit_routine.jpg" alt="CoachFit AI 추천 루틴 및 앞뒷면 근육 점등 화면" class="phone-shot zoomable" loading="lazy" />
+                    </div>
+                  </div>
+                  <div class="media-pane" data-pane="stats">
+                    <div class="phone-pair">
+                      <img src="assets/media/coachfit_stats.jpg" alt="CoachFit 3개월 성장 통계 볼륨 차트 화면" class="phone-shot zoomable" loading="lazy" />
+                      <img src="assets/media/coachfit_chat.jpg" alt="CoachFit AI 1:1 코치 맞춤 채팅 화면" class="phone-shot zoomable" loading="lazy" />
+                    </div>
+                  </div>
+                  <div class="media-pane" data-pane="record">
+                    <div class="phone-pair">
+                      <img src="assets/media/coachfit_record.jpg" alt="CoachFit 운동 세트 기록 및 자동 휴식 타이머 화면" class="phone-shot zoomable" loading="lazy" />
+                      <img src="assets/media/coachfit_poster.jpg" alt="CoachFit 전체 시연 화면" class="phone-shot zoomable" style="border-radius:10px; object-fit:cover;" loading="lazy" />
+                    </div>
+                  </div>
+                </div>
+                <div class="media-controls">
+                  <div class="media-tabs" role="tablist" aria-label="CoachFit 화면 전환">
+                    <button type="button" class="media-tab" role="tab" aria-selected="true" data-target="video">▶ 구동 영상</button>
+                    <button type="button" class="media-tab" role="tab" aria-selected="false" data-target="home">홈 · 3D 근육맵</button>
+                    <button type="button" class="media-tab" role="tab" aria-selected="false" data-target="stats">통계 · AI 코칭</button>
+                    <button type="button" class="media-tab" role="tab" aria-selected="false" data-target="record">세트 기록</button>
+                  </div>
+                  <span class="media-caption">실제 배포 앱 시연 (1:04)</span>
+                </div>
               </div>
-              <svg class="visual-diagram" viewBox="0 0 320 96" fill="none" role="img" aria-label="CoachFit 단일 통합 백엔드 흐름 도식">
-                <rect x="6" y="24" width="76" height="48" rx="8" fill="#151C2C" stroke="#00E5A0" stroke-width="1.5"/>
-                <text x="44" y="45" text-anchor="middle" fill="#F1F5F9" font-size="10.5" font-weight="700">Flutter 3D</text>
-                <text x="44" y="60" text-anchor="middle" fill="#94A3B8" font-size="8.5">근육맵 · 차트</text>
-                <path d="M84 48 H114" stroke="#00E5A0" stroke-width="1.6" stroke-dasharray="3 2"/>
-                <rect x="116" y="14" width="96" height="68" rx="8" fill="#1E1B4B" stroke="#7C6CFF" stroke-width="1.6"/>
-                <text x="164" y="36" text-anchor="middle" fill="#FFFFFF" font-size="10.5" font-weight="700">FastAPI :8000</text>
-                <text x="164" y="51" text-anchor="middle" fill="#A5B4FC" font-size="8.2">JWT · RateLimiter</text>
-                <text x="164" y="64" text-anchor="middle" fill="#34D399" font-size="8.2">SHA-256 Cache</text>
-                <path d="M214 34 H238" stroke="#7C6CFF" stroke-width="1.5"/>
-                <path d="M214 62 H238" stroke="#FF6B4A" stroke-width="1.5"/>
-                <rect x="240" y="14" width="74" height="30" rx="6" fill="#151C2C" stroke="#60A5FA" stroke-width="1.2"/>
-                <text x="277" y="32" text-anchor="middle" fill="#DBEAFE" font-size="8.8" font-weight="600">Bedrock LLM</text>
-                <rect x="240" y="52" width="74" height="30" rx="6" fill="#151C2C" stroke="#FF6B4A" stroke-width="1.2"/>
-                <text x="277" y="70" text-anchor="middle" fill="#FED7AA" font-size="8.8" font-weight="600">Rule Fallback</text>
-              </svg>
             </div>
 
-            <div class="project-body">
-              <div class="project-head">
-                <div class="project-meta">2026 · 2인 팀 (윤희호, 강민권) · AWS EC2 &amp; GitHub Actions</div>
-                <h3 class="project-title">CoachFit — 하이브리드 AI 피트니스 코칭</h3>
-                <p class="project-summary">
-                  생성형 AI 맞춤 루틴·1:1 코칭과 다중 레이어 3D 근육 시각화를 결합한 크로스플랫폼 피트니스 트래킹 플랫폼.
-                </p>
+            <div class="showcase-info">
+              <div class="project-index">
+                <strong>01</strong>
+                <span>2026 · 2인 팀 (윤희호, 강민권) · KAICTS 2026 구두발표</span>
               </div>
+              <h3 class="showcase-title">CoachFit — AI 피트니스 코칭 &amp; 3D 근육 시각화</h3>
+              <p class="showcase-summary">
+                운동 기록과 체성분 데이터를 바탕으로 맞춤형 루틴과 1:1 코칭을 제공하고,
+                자극되는 타겟 근육을 3D 인체 해부도 오버레이로 실시간 점등하는 크로스플랫폼 앱입니다.
+              </p>
 
-              <div class="role-box">
-                <strong>MY ROLE (강민권 · 122커밋 / PR 96건 참여)</strong>
-                FastAPI 단일 백엔드 통합(ADR-0004), Flutter 통계·기록·코칭 세션 복구 및 입력 검증, GitHub Actions OpenSSH 자동 배포, KAICTS 2026 공동 논문 집필
-              </div>
-
-              <ul class="evidence-list">
-                <li>1GB RAM(t2.micro) 한계 해소: Java+Python → FastAPI 단일 통합</li>
-                <li>비용 보호(<code>AiRateLimiter</code>·SHA-256 캐시) + 15ms 이내 무중단 폴백</li>
-                <li>KAICTS 2026 학술대회 구두발표(Oral) 논문 등재</li>
+              <ul class="story-points">
+                <li>
+                  <strong>문제와 설계 판단 (ADR-0004)</strong>
+                  초기 Java+Python 서버 2개 구조는 2인 팀 유지보수 부담과 AWS EC2(1GB RAM) OOM 위험이 컸습니다.
+                  FastAPI + PostgreSQL/SQLite 단일 서버로 통합해 메모리 점유를 낮추고 개발 속도를 높였습니다.
+                </li>
+                <li>
+                  <strong>내가 직접 맡은 범위 (122커밋 / PR 96건 참여)</strong>
+                  단일 백엔드 통합, Flutter 기간별(주간·월간·3개월) 볼륨 차트·입력 검증·세션 자동 복구,
+                  GitHub Actions OpenSSH 자동 배포 전환 및 KAICTS 학술대회 논문 공동 집필.
+                </li>
+                <li>
+                  <strong>검증된 결과</strong>
+                  <code>AiRateLimiter</code>(10/분·100/일·서버 300/일)와 SHA-256 캐시, 규칙 기반 폴백을 구축해
+                  API 장애·타임아웃 시에도 HTTP 500 없이 15ms 이내에 동일 스키마로 응답합니다.
+                </li>
               </ul>
 
-              <div class="tag-list">
-                <span class="tag">FastAPI</span>
-                <span class="tag">Flutter</span>
-                <span class="tag">PostgreSQL</span>
-                <span class="tag">AWS Bedrock</span>
-                <span class="tag">GitHub Actions</span>
-              </div>
+              <div class="stack-inline">Python · FastAPI · Flutter 3.x · SQLAlchemy · PostgreSQL · AWS Bedrock · EC2 · GitHub Actions</div>
 
-              <div class="project-actions">
+              <div class="showcase-links">
                 <a href="case-study/coachfit.html" class="btn btn-primary btn-sm">Case Study 상세 →</a>
-                <button type="button" class="btn btn-secondary btn-sm preview-btn" data-preview="coachfit">요약 미리보기</button>
-                <a href="https://github.com/kang3019/coach-fit" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm">GitHub ↗</a>
+                <a href="https://github.com/kang3019/coach-fit" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">GitHub ↗</a>
+                <a href="https://kang3019.github.io/coach-fit/" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">문서 포털 ↗</a>
               </div>
             </div>
           </article>
 
-          <!-- Project 02: Slay the Flutter -->
-          <article class="project-card">
-            <div class="project-visual v-slay">
-              <div class="visual-top">
-                <span class="visual-badge">CASE 02 · ARCHITECTURE / TDD</span>
-                <span class="pill pill-accent">446 Tests</span>
+          <!-- ==================== PROJECT 02: Slay the Flutter ==================== -->
+          <article class="showcase is-reversed" data-showcase="slay">
+            <div class="showcase-media">
+              <div class="media-stage">
+                <div class="media-viewport">
+                  <div class="media-pane active" data-pane="video">
+                    <video src="assets/media/slay-demo.mp4" poster="assets/media/slay_battle.jpg" autoplay muted loop playsinline controls preload="metadata" aria-label="Slay the Flutter 실제 플레이 영상"></video>
+                  </div>
+                  <div class="media-pane" data-pane="battle">
+                    <img src="assets/media/slay_battle.jpg" alt="Slay the Flutter 던전 카드 전투 화면" class="zoomable" loading="lazy" />
+                  </div>
+                  <div class="media-pane" data-pane="map">
+                    <img src="assets/media/slay_map.jpg" alt="Slay the Flutter CustomPaint 기반 12층 DAG 던전 맵" class="zoomable" loading="lazy" />
+                  </div>
+                  <div class="media-pane" data-pane="boss">
+                    <img src="assets/media/slay_boss.jpg" alt="Slay the Flutter 보스 철갑골렘 조우 화면" class="zoomable" loading="lazy" />
+                  </div>
+                </div>
+                <div class="media-controls">
+                  <div class="media-tabs" role="tablist" aria-label="Slay the Flutter 화면 전환">
+                    <button type="button" class="media-tab" role="tab" aria-selected="true" data-target="video">▶ 플레이 영상</button>
+                    <button type="button" class="media-tab" role="tab" aria-selected="false" data-target="battle">카드 전투</button>
+                    <button type="button" class="media-tab" role="tab" aria-selected="false" data-target="map">12층 DAG 맵</button>
+                    <button type="button" class="media-tab" role="tab" aria-selected="false" data-target="boss">보스전</button>
+                  </div>
+                  <span class="media-caption">446 Tests Passing · 0 Warnings</span>
+                </div>
               </div>
-              <svg class="visual-diagram" viewBox="0 0 320 96" fill="none" role="img" aria-label="Slay the Flutter 4계층 아키텍처 도식">
-                <rect x="8" y="28" width="68" height="40" rx="7" fill="#1E293B" stroke="#60A5FA" stroke-width="1.4"/>
-                <text x="42" y="46" text-anchor="middle" fill="#F8FAFC" font-size="9.2" font-weight="700">Presentation</text>
-                <text x="42" y="59" text-anchor="middle" fill="#94A3B8" font-size="7.8">CustomPaint</text>
-                <path d="M78 48 H94" stroke="#94A3B8" stroke-width="1.5"/>
-                <rect x="96" y="28" width="68" height="40" rx="7" fill="#271D4B" stroke="#7C6CFF" stroke-width="1.4"/>
-                <text x="130" y="46" text-anchor="middle" fill="#F8FAFC" font-size="9.2" font-weight="700">Application</text>
-                <text x="130" y="59" text-anchor="middle" fill="#C4B5FD" font-size="7.8">Riverpod</text>
-                <path d="M166 48 H182" stroke="#94A3B8" stroke-width="1.5"/>
-                <rect x="184" y="22" width="66" height="52" rx="7" fill="#0F2E24" stroke="#10E5A0" stroke-width="1.6"/>
-                <text x="217" y="44" text-anchor="middle" fill="#ECFDF5" font-size="9.5" font-weight="800">Domain</text>
-                <text x="217" y="58" text-anchor="middle" fill="#6EE7B7" font-size="7.8">Pure Dart</text>
-                <path d="M266 48 H252" stroke="#F59E0B" stroke-width="1.5"/>
-                <rect x="268" y="28" width="46" height="40" rx="7" fill="#2A1F14" stroke="#F59E0B" stroke-width="1.3"/>
-                <text x="291" y="46" text-anchor="middle" fill="#FEF3C7" font-size="9" font-weight="700">Data</text>
-                <text x="291" y="59" text-anchor="middle" fill="#FCD34D" font-size="7.5">Prefs</text>
-              </svg>
             </div>
 
-            <div class="project-body">
-              <div class="project-head">
-                <div class="project-meta">2026 · Flutter / Dart · 4-Layer + ADR 5건</div>
-                <h3 class="project-title">Slay the Flutter — 덱빌딩 로그라이크</h3>
-                <p class="project-summary">
-                  턴제 카드 전투, 12층 절차적 DAG 던전 맵, 메타 해금·세이브 슬롯을 순수 Dart 도메인 계층으로 분리 구현한 모바일 게임.
-                </p>
+            <div class="showcase-info">
+              <div class="project-index">
+                <strong>02</strong>
+                <span>2026 · Flutter / Dart · 4-Layer Architecture + ADR 5건</span>
               </div>
+              <h3 class="showcase-title">Slay the Flutter — 덱빌딩 로그라이크 게임</h3>
+              <p class="showcase-summary">
+                매 런마다 카드 30종(업그레이드 60종)과 유물 20종으로 덱을 구성해 12층 DAG 던전을 돌파하는 턴제 로그라이크입니다.
+                복잡한 게임 규칙을 화면과 완전히 분리해 자동화 테스트로 검증했습니다.
+              </p>
 
-              <div class="role-box">
-                <strong>MY ROLE (설계·구현·테스트 주도)</strong>
-                4-Layer 단방향 아키텍처 설계, <code>CustomPaint</code> 기반 DAG 맵 및 SSOT 좌표 공유(ADR-0005), 전투 상태 머신·유물·세이브 슬롯 구현 및 단위 테스트 구축
-              </div>
-
-              <ul class="evidence-list">
-                <li><strong>446개 자동화 테스트 전량 통과</strong> · <code>flutter analyze</code> 경고 0건</li>
-                <li>카드 30종(업그레이드 60종) · 유물 20종 · 몬스터 5종 · 12층 DAG</li>
-                <li>아키텍처 의사결정 레코드(ADR-0001~0005) 5건 문서화</li>
+              <ul class="story-points">
+                <li>
+                  <strong>순수 Dart 도메인 분리 (4계층 단방향)</strong>
+                  <code>Presentation → Application(Riverpod) → Domain(Pure Dart) ← Data</code>로 계층을 나누고
+                  Domain에 Flutter 임포트를 금지해 화면 없이 전투·상태이상·맵 생성 규칙을 단독 검증했습니다.
+                </li>
+                <li>
+                  <strong>핵심 설계 결정 (ADR-0005)</strong>
+                  12층 DAG 맵은 <code>CustomPaint</code>로 직접 그리고, 순수 함수 <code>computeNodePositions()</code>를
+                  Painter와 탭 히트 테스트가 공유해 그려지는 위치와 탭 인식 위치의 불일치를 원천 차단했습니다.
+                </li>
+                <li>
+                  <strong>검증된 품질</strong>
+                  <code>flutter test</code> <strong>446개 전량 통과</strong>, <code>flutter analyze</code> 경고 0건,
+                  기술 선택 근거를 담은 ADR 5건과 세이브 슬롯 3개(JSON 직렬화)를 완성했습니다.
+                </li>
               </ul>
 
-              <div class="tag-list">
-                <span class="tag">Flutter</span>
-                <span class="tag">Dart 3</span>
-                <span class="tag">Riverpod</span>
-                <span class="tag">CustomPaint</span>
-                <span class="tag">TDD</span>
-              </div>
+              <div class="stack-inline">Flutter 3.x · Dart 3 · Riverpod · CustomPaint · Flame · SharedPreferences · flutter_test</div>
 
-              <div class="project-actions">
+              <div class="showcase-links">
                 <a href="case-study/slay-the-flutter.html" class="btn btn-primary btn-sm">Case Study 상세 →</a>
-                <button type="button" class="btn btn-secondary btn-sm preview-btn" data-preview="slay">요약 미리보기</button>
-                <a href="https://github.com/kang3019/slay-the-flutter" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm">GitHub ↗</a>
+                <a href="https://github.com/kang3019/slay-the-flutter" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">GitHub ↗</a>
               </div>
             </div>
           </article>
 
-          <!-- Project 03: CampusRun -->
-          <article class="project-card">
-            <div class="project-visual v-campus">
-              <div class="visual-top">
-                <span class="visual-badge">CASE 03 · UNITY 6 CORE</span>
-                <span class="pill pill-coral">축제 전시작</span>
+          <!-- ==================== PROJECT 03: CampusRun ==================== -->
+          <article class="showcase" data-showcase="campusrun">
+            <div class="showcase-media">
+              <div class="media-stage">
+                <div class="media-viewport">
+                  <div class="media-pane active" data-pane="video">
+                    <video src="assets/media/campusrun-demo.mp4" poster="assets/media/campusrun_title.jpg" autoplay muted loop playsinline controls preload="metadata" aria-label="지각 5분전 실제 실행 화면 영상"></video>
+                  </div>
+                  <div class="media-pane" data-pane="title">
+                    <img src="assets/media/campusrun_title.jpg" alt="지각 5분전 타이틀 및 TOP 5 랭킹 화면" class="zoomable" loading="lazy" />
+                  </div>
+                  <div class="media-pane" data-pane="scene">
+                    <img src="assets/media/campusrun_play1.jpg" alt="지각 5분전 캠퍼스 등교길 장애물 및 차량 주행 화면" class="zoomable" loading="lazy" />
+                  </div>
+                </div>
+                <div class="media-controls">
+                  <div class="media-tabs" role="tablist" aria-label="지각 5분전 화면 전환">
+                    <button type="button" class="media-tab" role="tab" aria-selected="true" data-target="video">▶ 실행 화면</button>
+                    <button type="button" class="media-tab" role="tab" aria-selected="false" data-target="title">타이틀 · 조작</button>
+                    <button type="button" class="media-tab" role="tab" aria-selected="false" data-target="scene">등교길 씬</button>
+                  </div>
+                  <span class="media-caption">10/16 소프트웨어학과 축제 부스 전시작</span>
+                </div>
               </div>
-              <svg class="visual-diagram" viewBox="0 0 320 96" fill="none" role="img" aria-label="지각 5분전 Unity 코어 루프 도식">
-                <rect x="8" y="20" width="84" height="56" rx="8" fill="#1C1917" stroke="#FB923C" stroke-width="1.5"/>
-                <text x="50" y="42" text-anchor="middle" fill="#FFF7ED" font-size="10" font-weight="700">1×1 Grid Hop</text>
-                <text x="50" y="58" text-anchor="middle" fill="#FDBA74" font-size="8.2">New Input System</text>
-                <path d="M94 48 H116" stroke="#FB923C" stroke-width="1.5"/>
-                <rect x="118" y="20" width="90" height="56" rx="8" fill="#172554" stroke="#60A5FA" stroke-width="1.5"/>
-                <text x="163" y="42" text-anchor="middle" fill="#EFF6FF" font-size="10" font-weight="700">LaneManager</text>
-                <text x="163" y="58" text-anchor="middle" fill="#93C5FD" font-size="8.2">Object Pool · 120fps</text>
-                <path d="M210 48 H232" stroke="#60A5FA" stroke-width="1.5"/>
-                <rect x="234" y="20" width="78" height="56" rx="8" fill="#0F2E24" stroke="#10E5A0" stroke-width="1.5"/>
-                <text x="273" y="42" text-anchor="middle" fill="#ECFDF5" font-size="10" font-weight="700">GameEvents</text>
-                <text x="273" y="58" text-anchor="middle" fill="#6EE7B7" font-size="8.2">TOP 5 랭킹</text>
-              </svg>
             </div>
 
-            <div class="project-body">
-              <div class="project-head">
-                <div class="project-meta">2026.10 · 4인 팀 · 메인 개발자(Core)</div>
-                <h3 class="project-title">지각 5분전 (CampusRun) — 3D 아케이드</h3>
-                <p class="project-summary">
-                  대학생 1교시 등교길 공감을 담은 1분 탭 액션 3D 아케이드 게임. 신구대학교 소프트웨어학과 10/16 축제 부스 전시 완성작.
-                </p>
+            <div class="showcase-info">
+              <div class="project-index">
+                <strong>03</strong>
+                <span>2026.10 · 4인 팀 · 메인 개발자 (Core)</span>
               </div>
+              <h3 class="showcase-title">지각 5분전 (CampusRun) — 3D 탭 아케이드</h3>
+              <p class="showcase-summary">
+                신구대학교 소프트웨어학과 축제 부스 전시를 위해 제작한 1분 플레이 루프 3D 아케이드 게임입니다.
+                공유 킥보드·셔틀버스·물웅덩이 널판지·지상철 등 6대 캠퍼스 장애물을 피해 1교시 출석을 향해 달립니다.
+              </p>
 
-              <div class="role-box">
-                <strong>MY ROLE (강민권 · 메인 개발자 Core &amp; 통합 총괄)</strong>
-                1×1 그리드 홉 이동, 절차적 무한 등교길 레인 스폰 엔진(<code>LaneManager</code>), 충돌 판정·로컬 TOP 5 랭킹 연동, 오브젝트 풀 최적화 및 Git 통합 총괄
-              </div>
-
-              <ul class="evidence-list">
-                <li>Vehicle/Track Object Pooling 및 120fps 타깃 프레임 안정화</li>
-                <li>Event-Driven(<code>GameEvents</code>)으로 이동·충돌·UI·오디오 결합도 분리</li>
-                <li>축제 부스 현장 1분 회전율 중심 UX 및 6대 캠퍼스 기믹 구현</li>
+              <ul class="story-points">
+                <li>
+                  <strong>내가 직접 맡은 범위 (4인 팀 Core &amp; 통합 총괄)</strong>
+                  1×1 그리드 홉 이동(<code>GridPlayerController</code>), 절차적 무한 레인 스포너(<code>LaneManager</code>),
+                  충돌 판정·로컬 TOP 5 랭킹 연동, 오브젝트 풀 최적화 및 GitHub 브랜치 통합을 담당했습니다.
+                </li>
+                <li>
+                  <strong>협업 구조와 성능 최적화</strong>
+                  <code>GameEvents</code> 정적 이벤트 버스로 이동·충돌·UI·오디오 간 결합도를 분리하고,
+                  차량·트랙 오브젝트 풀링으로 무한 레인 생성 시 GC 프레임 드랍을 줄여 120fps 타깃으로 안정화했습니다.
+                </li>
+                <li>
+                  <strong>전시 현장 UX</strong>
+                  누구나 첫 3초 안에 조작을 익히도록 키보드/터치 통합 입력과 로컬 TOP 5 + 현장 화이트보드 듀얼 랭킹을 운영했습니다.
+                </li>
               </ul>
 
-              <div class="tag-list">
-                <span class="tag">Unity 6</span>
-                <span class="tag">C#</span>
-                <span class="tag">URP</span>
-                <span class="tag">Object Pool</span>
-                <span class="tag">Firebase</span>
-              </div>
+              <div class="stack-inline">Unity 6 (6000.6.0f1) · C# · URP · New Input System · Object Pooling · Firebase</div>
 
-              <div class="project-actions">
+              <div class="showcase-links">
                 <a href="case-study/campusrun.html" class="btn btn-primary btn-sm">Case Study 상세 →</a>
-                <button type="button" class="btn btn-secondary btn-sm preview-btn" data-preview="campus">요약 미리보기</button>
-                <a href="https://github.com/kang3019/CampusRun" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm">GitHub ↗</a>
+                <a href="https://github.com/kang3019/CampusRun" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">GitHub ↗</a>
               </div>
             </div>
           </article>
         </div>
 
-        <!-- Secondary Supporting Projects (강의자료: 대표 2~3개 집중 + 나머지는 보조로 분리) -->
-        <div class="sub-heading">
-          <h3>보조 프로젝트 및 전공 실습 아카이브</h3>
-          <span>도메인 확장 · 서버/MCP/Spring 기초 검증 프로젝트</span>
-        </div>
+        <!-- ==================== Supporting Projects ==================== -->
+        <div class="supporting-block">
+          <div class="supporting-head">
+            <h3>기타 수행 프로젝트 및 전공 실습</h3>
+            <span>대표 3개 외 도메인 확장 · 서버/MCP/Spring 구현 기록</span>
+          </div>
 
-        <div class="supporting-grid">
-          <article class="mini-card">
-            <div class="mini-card-top">
-              <span class="pill pill-accent">FLUTTER + NODE.JS</span>
-              <span class="project-meta">모바일 · 프록시</span>
-            </div>
-            <h4>Spiko — 영어 학습 &amp; DeepL 번역 앱</h4>
-            <p>
-              Firebase Firestore, Google MLKit 번역, Flutter TTS, Node.js/Express 기반 DeepL API 프록시 서버(<code>server.mjs</code>)를 연동해 어휘·문법 퀴즈, 리스닝, 번역기 화면을 구현했습니다.
-            </p>
-            <div class="mini-note">
-              <strong>구현 범위 명시:</strong> DeepL 번역 프록시 및 학습 화면 20+종 구현 완료 · AI 튜터 채팅 탭은 모의 응답 프로토타입 단계
-            </div>
-            <div class="tag-list">
-              <span class="tag">Flutter</span>
-              <span class="tag">Node.js Express</span>
-              <span class="tag">Firebase</span>
-              <span class="tag">DeepL API</span>
-            </div>
-          </article>
+          <div class="archive-grid">
+            <article class="archive-item">
+              <span class="archive-meta">04 · FLUTTER + NODE.JS EXPRESS</span>
+              <h4>Spiko — 영어 학습 &amp; DeepL 번역 앱</h4>
+              <p>
+                Firebase Firestore, Google MLKit, Flutter TTS와 Node.js/Express 기반 DeepL 번역 프록시 서버(<code>server.mjs</code>)를 연동해
+                20개 이상의 학습·퀴즈·번역 화면을 구현했습니다.
+              </p>
+              <div class="archive-note">구현 범위 명시: 번역 프록시 및 학습 화면 완료 · AI 튜터 탭은 모의 응답 프로토타입 단계</div>
+            </article>
 
-          <article class="mini-card">
-            <div class="mini-card-top">
-              <span class="pill pill-mint">PYTHON · MCP</span>
-              <span class="project-meta">AI Agent · Tooling</span>
-            </div>
-            <h4>PDF 셀프체크 AI Agent &amp; MCP Server</h4>
-            <p>
-              <code>FastMCP</code>로 강의 PDF 문서를 탐색·추출하는 MCP 서버(<code>list_pdfs</code>, <code>read_pdf</code>, <code>read_selfcheck</code>)를 구축하고, PyMuPDF 정규식 파서로 셀프체크 문제를 HTML 인터랙티브 퀴즈로 자동 변환했습니다.
-            </p>
-            <div class="mini-note">
-              <strong>설계 포인트:</strong> 외부 LLM API 키 없이도 동작하는 결정론적 PDF 파싱 파이프라인 + 표준 MCP 도구 인터페이스 분리
-            </div>
-            <div class="tag-list">
-              <span class="tag">Python</span>
-              <span class="tag">FastMCP</span>
-              <span class="tag">PyMuPDF</span>
-              <span class="tag">HTML Quiz</span>
-            </div>
-          </article>
+            <article class="archive-item">
+              <span class="archive-meta">05 · PYTHON · FASTMCP · PYMUPDF</span>
+              <h4>PDF 셀프체크 AI Agent &amp; MCP Server</h4>
+              <p>
+                <code>FastMCP</code> 기반 <code>pdf-reader</code> MCP 서버(<code>list_pdfs</code>, <code>read_pdf</code>, <code>read_selfcheck</code>)를 구축하고,
+                강의 PDF에서 셀프체크 문제를 파싱해 HTML 인터랙티브 퀴즈로 자동 변환했습니다.
+              </p>
+              <div class="archive-note">외부 API 키 없이 동작하는 결정론적 PDF 파싱 파이프라인 + 표준 MCP 도구 분리</div>
+            </article>
 
-          <article class="mini-card">
-            <div class="mini-card-top">
-              <span class="pill pill-neutral">JAVA · SPRING MVC</span>
-              <span class="project-meta">전공 웹 백엔드</span>
-            </div>
-            <h4>BookStore — Spring MVC 도서 관리 웹</h4>
-            <p>
-              Spring MVC 계층형 아키텍처(<code>Controller → Service → Repository</code>), JDBC Template <code>BookRowMapper</code>, Multipart 도서 이미지 업로드/다운로드, <code>MonitoringInterceptor</code> 및 전역 예외 처리를 구현했습니다.
-            </p>
-            <div class="mini-note">
-              <strong>핵심 학습:</strong> <code>@ExceptionHandler</code> / <code>CommonExceptionAdvice</code> 기반 일관된 오류 응답과 RDB 스키마(<code>book</code>) CRUD 구현
-            </div>
-            <div class="tag-list">
-              <span class="tag">Java</span>
-              <span class="tag">Spring MVC</span>
-              <span class="tag">JDBC</span>
-              <span class="tag">Tomcat 10</span>
-            </div>
-          </article>
+            <article class="archive-item">
+              <span class="archive-meta">06 · JAVA · SPRING MVC · JDBC</span>
+              <h4>BookStore — Spring MVC 도서 관리 웹</h4>
+              <p>
+                <code>Controller → Service → Repository</code> 계층 구조, JDBC <code>BookRowMapper</code>,
+                Multipart 도서 이미지 업로드·다운로드, <code>MonitoringInterceptor</code>와 전역 예외 처리를 구현했습니다.
+              </p>
+              <div class="archive-note"><code>@ExceptionHandler</code> / <code>CommonExceptionAdvice</code> 기반 오류 응답 및 RDB 스키마 설계</div>
+            </article>
+          </div>
         </div>
       </div>
     </section>
 
     <!-- ======================== 03. ENGINEERING DEEP-DIVE ======================== -->
-    <section id="engineering">
+    <section id="engineering" class="band">
       <div class="container">
-        <div class="section-header">
-          <div>
-            <div class="section-kicker">03 / ENGINEERING DEEP-DIVE</div>
-            <h2 class="section-title">설계 의사결정 · 트러블슈팅 · 검증 사례</h2>
-            <p class="section-desc">
-              여러 프로젝트에서 공통으로 마주한 공학적 문제를 <strong>증상(Symptom) → 원인(Root Cause) → 의사결정(Decision) → 검증(Validation)</strong>의 4단계로 정리했습니다.
-            </p>
-          </div>
-          <div class="filter-bar" role="group" aria-label="엔지니어링 주제 필터">
-            <button class="filter-btn active" data-filter="all" aria-pressed="true">전체 (4)</button>
-            <button class="filter-btn" data-filter="architecture" aria-pressed="false">Architecture</button>
-            <button class="filter-btn" data-filter="troubleshooting" aria-pressed="false">Troubleshooting</button>
-            <button class="filter-btn" data-filter="quality" aria-pressed="false">Performance &amp; Test</button>
-          </div>
+        <div class="sec-head">
+          <div class="sec-num">02 / ENGINEERING DECISIONS</div>
+          <h2 class="sec-title">설계 의사결정과 트러블슈팅</h2>
+          <p class="sec-desc">
+            프로젝트를 진행하며 마주한 문제를 <strong>증상 → 원인 → 결정 → 검증</strong>의 흐름으로 정리했습니다.
+          </p>
         </div>
 
-        <div class="eng-grid">
-          <!-- Eng Card 1 -->
-          <article class="eng-card" data-category="architecture">
-            <div class="eng-card-head">
-              <span class="pill pill-accent">ARCHITECTURE · ADR-0004</span>
-              <span class="project-meta">CoachFit</span>
-            </div>
-            <h3>2인 팀 Java+Python 이원화 서버 → FastAPI 단일 백엔드 통합</h3>
-            <div class="four-step">
-              <div class="step-item is-issue">
-                <span class="step-label">01 SYMPTOM</span>
-                <p>Java(8080) + Python(8000) 동시 운용 시 DTO 이중 작성과 AWS t2.micro(1GB RAM) 환경에서 JVM 메모리 OOM 위험 발생.</p>
-              </div>
-              <div class="step-item">
-                <span class="step-label">02 ROOT CAUSE</span>
-                <p>2인 팀 규모 대비 마이크로서비스 분리가 오버엔지니어링으로 작용해 포트·통신·배포 복잡도만 가중.</p>
-              </div>
-              <div class="step-item">
-                <span class="step-label">03 DECISION</span>
-                <p>Spring 단일화 대신 AI 생태계 적합성과 경량 메모리를 고려해 FastAPI + PostgreSQL/SQLite(SQLAlchemy) 단일 서버 채택.</p>
-              </div>
-              <div class="step-item is-verify">
-                <span class="step-label">04 VALIDATION</span>
-                <p>포트 8000 단일화로 API·AI·정적 웹 서빙 통합, 1GB 프리티어 EC2 안정 구동 및 KAICTS 2026 논문 아키텍처 확정.</p>
-              </div>
-            </div>
-            <div class="eng-card-foot">
-              <span>관련 문서: ADR-0004-unify-fastapi-postgresql-backend.md</span>
-              <a href="case-study/coachfit.html#sec-tradeoff">상세 보기 →</a>
-            </div>
-          </article>
-
-          <!-- Eng Card 2 -->
-          <article class="eng-card" data-category="troubleshooting quality">
-            <div class="eng-card-head">
-              <span class="pill pill-coral">TROUBLESHOOTING · AI GUARD</span>
-              <span class="project-meta">CoachFit</span>
-            </div>
-            <h3>상용 LLM 과금 폭주·API 장애 대비 3단계 가드 및 무중단 폴백</h3>
-            <div class="four-step">
-              <div class="step-item is-issue">
-                <span class="step-label">01 SYMPTOM</span>
-                <p>반복 요청 시 LLM API 비용 급증 및 키 오류·타임아웃 발생 시 코칭 기능 전체가 HTTP 500으로 중단될 위험.</p>
-              </div>
-              <div class="step-item">
-                <span class="step-label">02 ROOT CAUSE</span>
-                <p>외부 API 호출에 대한 속도 제한·중복 입력 캐싱이 없고, LLM JSON 응답 누락 필드에 대한 방어 로직 부재.</p>
-              </div>
-              <div class="step-item">
-                <span class="step-label">03 DECISION</span>
-                <p><code>threading.Lock</code> 기반 <code>AiRateLimiter</code>(10/분·100/일·서버 300/일), SHA-256 <code>CoachingCache</code>, 규칙 기반 스마트 폴백 및 <code>_safe_routine_item</code> 파서 구현.</p>
-              </div>
-              <div class="step-item is-verify">
-                <span class="step-label">04 VALIDATION</span>
-                <p>정상·캐시 히트·한도 초과(429)·API 장애 4대 시나리오 검증 완료 — 모든 예외에서 HTTP 500 없이 15ms 이내 스키마 응답.</p>
-              </div>
-            </div>
-            <div class="eng-card-foot">
-              <span>관련 코드: python-ai-backend/app/services/ai_usage_guard.py</span>
-              <a href="case-study/coachfit.html#sec-trouble">상세 보기 →</a>
-            </div>
-          </article>
-
-          <!-- Eng Card 3 -->
-          <article class="eng-card" data-category="architecture quality">
-            <div class="eng-card-head">
-              <span class="pill pill-mint">ARCHITECTURE · ADR-0005</span>
-              <span class="project-meta">Slay the Flutter</span>
-            </div>
-            <h3>DAG 던전 맵 렌더링과 탭 히트 테스트 좌표 불일치 원천 차단</h3>
-            <div class="four-step">
-              <div class="step-item is-issue">
-                <span class="step-label">01 SYMPTOM</span>
-                <p>12층 방향 비순환 그래프(DAG) 맵에서 대각선 연결선 렌더링과 노드 탭 인식 영역이 어긋나거나 위젯 트리가 비대해질 문제.</p>
-              </div>
-              <div class="step-item">
-                <span class="step-label">02 ROOT CAUSE</span>
-                <p>Row/Column+Stack 위젯 조합은 대각선 렌더링이 불가하며, GlobalKey 기반 좌표 역추적은 렌더링·입력 간 오차를 유발.</p>
-              </div>
-              <div class="step-item">
-                <span class="step-label">03 DECISION</span>
-                <p><code>CustomPaint</code>를 채택하고 순수 함수 <code>computeNodePositions(nodes, size)</code>를 Painter와 GestureDetector의 단일 진실 원천(SSOT)으로 공유.</p>
-              </div>
-              <div class="step-item is-verify">
-                <span class="step-label">04 VALIDATION</span>
-                <p>좌표 계산·DAG 5대 제약·전투 엔진 포함 <strong>446개 자동화 테스트 전량 통과</strong> 및 <code>flutter analyze</code> 경고 0건 달성.</p>
-              </div>
-            </div>
-            <div class="eng-card-foot">
-              <span>관련 문서: docs/decisions/ADR-0005-map-rendering-strategy.md</span>
-              <a href="case-study/slay-the-flutter.html#sec-tradeoff">상세 보기 →</a>
-            </div>
-          </article>
-
-          <!-- Eng Card 4 -->
-          <article class="eng-card" data-category="troubleshooting">
-            <div class="eng-card-head">
-              <span class="pill pill-coral">TROUBLESHOOTING · CI/CD &amp; POOL</span>
-              <span class="project-meta">CoachFit · CampusRun</span>
-            </div>
-            <h3>서드파티 CI 액션 504 장애 우회 및 Unity 120fps 풀링 최적화</h3>
-            <div class="four-step">
-              <div class="step-item is-issue">
-                <span class="step-label">01 SYMPTOM</span>
-                <p>CoachFit 배포 시 <code>appleboy/drone-ssh</code> 504 다운로드 장애 발생 / CampusRun 무한 레인 생성 시 차량·트랙 오브젝트 GC 스파이크.</p>
-              </div>
-              <div class="step-item">
-                <span class="step-label">02 ROOT CAUSE</span>
-                <p>외부 Docker/Action 의존성 장애가 배포 파이프라인을 차단 / 매 레인마다 <code>Instantiate/Destroy</code> 반복으로 프레임 드랍 유발.</p>
-              </div>
-              <div class="step-item">
-                <span class="step-label">03 DECISION</span>
-                <p>Ubuntu 기본 OpenSSH 직접 배포 + <code>/health</code> 6회 헬스체크 루프로 전환(<code>deploy.yml</code>) / Vehicle·Track Object Pool 재사용 구조 적용.</p>
-              </div>
-              <div class="step-item is-verify">
-                <span class="step-label">04 VALIDATION</span>
-                <p>CoachFit PR #89 이후 외부 액션 의존 없는 자동 배포 안정화 / CampusRun 10/16 축제 부스 전시 빌드 120fps 타깃 구동.</p>
-              </div>
-            </div>
-            <div class="eng-card-foot">
-              <span>관련 커밋: 4fb5e17 (OpenSSH) · feature/optimize-pools</span>
-              <a href="case-study/campusrun.html#sec-trouble">상세 보기 →</a>
-            </div>
-          </article>
+        <div class="eng-tabs" role="tablist" aria-label="엔지니어링 사례 선택">
+          <button type="button" class="eng-tab" role="tab" aria-selected="true" aria-controls="eng-1" id="etab-1">01 단일 백엔드 통합</button>
+          <button type="button" class="eng-tab" role="tab" aria-selected="false" aria-controls="eng-2" id="etab-2">02 AI 비용 보호 · 폴백</button>
+          <button type="button" class="eng-tab" role="tab" aria-selected="false" aria-controls="eng-3" id="etab-3">03 CustomPaint SSOT</button>
+          <button type="button" class="eng-tab" role="tab" aria-selected="false" aria-controls="eng-4" id="etab-4">04 OpenSSH · 120fps 풀링</button>
         </div>
+
+        <article id="eng-1" class="eng-panel active" role="tabpanel" aria-labelledby="etab-1">
+          <div class="eng-panel-head">
+            <div>
+              <div class="archive-meta">COACHFIT · ADR-0004</div>
+              <h3>2인 팀 Java+Python 이원화 서버 → FastAPI 단일 백엔드 통합</h3>
+            </div>
+            <span class="media-caption">Accepted · 2026.10</span>
+          </div>
+          <div class="eng-steps">
+            <div class="eng-step">
+              <h4>01 SYMPTOM</h4>
+              <p>Java Spring Boot(8080)와 Python FastAPI(8000)를 함께 운영하면서 DTO를 양쪽 언어로 중복 작성해야 했고, AWS EC2 프리티어(t2.micro, 1GB RAM)에서 JVM과 Python 동시 구동 시 메모리 부족(OOM) 위험이 발생했습니다.</p>
+            </div>
+            <div class="eng-step">
+              <h4>02 ROOT CAUSE</h4>
+              <p>2인 팀 규모 대비 마이크로서비스 분리가 오버엔지니어링으로 작용해, 핵심 기능 개발보다 서버 간 통신·포트 관리·배포 복잡도가 더 커졌습니다.</p>
+            </div>
+            <div class="eng-step">
+              <h4>03 DECISION</h4>
+              <p>Spring 단일화(LLM 생태계 연동 생산성 저하) 대신 <strong>Python FastAPI + PostgreSQL/SQLite(SQLAlchemy)</strong> 단일 백엔드 통합을 채택했습니다.</p>
+            </div>
+            <div class="eng-step">
+              <h4>04 VALIDATION</h4>
+              <p>포트 8000 단일 서버에서 REST API·AI 코칭·Flutter 정적 웹 서빙을 통합 운영하고, 1GB RAM 환경에서 안정 구동을 확인해 KAICTS 2026 논문 아키텍처로 확정했습니다.</p>
+            </div>
+          </div>
+          <div class="eng-panel-foot">
+            <span>관련 문서: <code>planning/decisions/ADR-0004-unify-fastapi-postgresql-backend.md</code></span>
+            <a href="case-study/coachfit.html#sec-tradeoff">CoachFit Case Study에서 자세히 보기 →</a>
+          </div>
+        </article>
+
+        <article id="eng-2" class="eng-panel" role="tabpanel" aria-labelledby="etab-2">
+          <div class="eng-panel-head">
+            <div>
+              <div class="archive-meta">COACHFIT · RELIABILITY &amp; COST GUARD</div>
+              <h3>상용 LLM 과금 폭주 및 API 장애 대비 3단계 보호 계층</h3>
+            </div>
+            <span class="media-caption">KAICTS 2026 표 3 검증</span>
+          </div>
+          <div class="eng-steps">
+            <div class="eng-step">
+              <h4>01 SYMPTOM</h4>
+              <p>동일한 조건으로 AI 루틴을 반복 요청할 때 상용 LLM API 비용이 누적되고, 외부 API 키 오류나 타임아웃 발생 시 코칭 기능이 HTTP 500으로 전면 중단될 위험이 있었습니다.</p>
+            </div>
+            <div class="eng-step">
+              <h4>02 ROOT CAUSE</h4>
+              <p>사용자·서버 단위의 호출 제한과 중복 입력 캐싱이 없었고, LLM JSON 응답에서 세트/반복 필드가 누락될 때를 대비한 방어 파서가 부재했습니다.</p>
+            </div>
+            <div class="eng-step">
+              <h4>03 DECISION</h4>
+              <p><code>threading.Lock</code> 기반 슬라이딩 윈도우 <code>AiRateLimiter</code>(10/분·100/일·서버 300/일), 당일 입력의 SHA-256 <code>CoachingCache</code>, 방어 파서 및 규칙 기반 스마트 폴백을 구현했습니다.</p>
+            </div>
+            <div class="eng-step">
+              <h4>04 VALIDATION</h4>
+              <p>정상 호출·캐시 히트·한도 초과(HTTP 429)·API 장애의 4가지 시나리오를 검증한 결과, 모든 예외 상황에서 HTTP 500 없이 <strong>15ms 이내</strong> 유효 스키마 응답을 반환했습니다.</p>
+            </div>
+          </div>
+          <div class="eng-panel-foot">
+            <span>관련 코드: <code>python-ai-backend/app/services/ai_usage_guard.py</code></span>
+            <a href="case-study/coachfit.html#sec-code">실제 Python 구현 코드 보기 →</a>
+          </div>
+        </article>
+
+        <article id="eng-3" class="eng-panel" role="tabpanel" aria-labelledby="etab-3">
+          <div class="eng-panel-head">
+            <div>
+              <div class="archive-meta">SLAY THE FLUTTER · ADR-0005</div>
+              <h3>12층 DAG 던전 맵 렌더링과 탭 히트 테스트 좌표 불일치 해결</h3>
+            </div>
+            <span class="media-caption">446 Tests Passing</span>
+          </div>
+          <div class="eng-steps">
+            <div class="eng-step">
+              <h4>01 SYMPTOM</h4>
+              <p>12층 방향 비순환 그래프(DAG) 던전 맵에서 노드 간 대각선 경로를 그리면서 동시에 정확한 노드 탭 인식을 보장해야 했습니다.</p>
+            </div>
+            <div class="eng-step">
+              <h4>02 ROOT CAUSE</h4>
+              <p>Row/Column+Stack 위젯 조합은 대각선 선을 그릴 수 없고 <code>GlobalKey</code> 역추적 시 그리기 좌표와 탭 좌표가 어긋나며, 외부 그래프 패키지는 커스텀 글로우·상태 표현에 제약이 있었습니다.</p>
+            </div>
+            <div class="eng-step">
+              <h4>03 DECISION</h4>
+              <p><code>CustomPaint</code>를 채택하고 순수 함수 <code>computeNodePositions(nodes, size)</code>를 Painter와 GestureDetector의 단일 진실 원천(SSOT)으로 공유했습니다.</p>
+            </div>
+            <div class="eng-step">
+              <h4>04 VALIDATION</h4>
+              <p>좌표 계산·DAG 5대 제약·전투 엔진을 포함한 <strong>446개 자동화 테스트 전량 통과</strong>와 <code>flutter analyze</code> 경고 0건을 달성했습니다.</p>
+            </div>
+          </div>
+          <div class="eng-panel-foot">
+            <span>관련 문서: <code>docs/decisions/ADR-0005-map-rendering-strategy.md</code></span>
+            <a href="case-study/slay-the-flutter.html#sec-tradeoff">Slay the Flutter Case Study 보기 →</a>
+          </div>
+        </article>
+
+        <article id="eng-4" class="eng-panel" role="tabpanel" aria-labelledby="etab-4">
+          <div class="eng-panel-head">
+            <div>
+              <div class="archive-meta">COACHFIT CI/CD · CAMPUSRUN UNITY</div>
+              <h3>서드파티 배포 액션 504 장애 우회 및 Unity 120fps 풀링 최적화</h3>
+            </div>
+            <span class="media-caption">Production &amp; Exhibition</span>
+          </div>
+          <div class="eng-steps">
+            <div class="eng-step">
+              <h4>01 SYMPTOM</h4>
+              <p>CoachFit 자동 배포 중 <code>appleboy/drone-ssh</code> 액션이 504 다운로드 오류로 중단되었고, CampusRun 무한 레인 생성 시 차량·트랙 오브젝트 GC 스파이크가 발생했습니다.</p>
+            </div>
+            <div class="eng-step">
+              <h4>02 ROOT CAUSE</h4>
+              <p>외부 Docker/Action 의존성 장애가 CI 파이프라인을 막았고, Unity 런타임 중 잦은 <code>Instantiate/Destroy</code> 호출이 탭 조작 타이밍에 프레임 드랍을 유발했습니다.</p>
+            </div>
+            <div class="eng-step">
+              <h4>03 DECISION</h4>
+              <p>CoachFit은 Ubuntu 기본 OpenSSH 직접 배포 + <code>/health</code> 6회 헬스체크 루프(<code>4fb5e17</code>)로 전환했고, CampusRun은 Vehicle/Track Object Pool 재사용 구조를 적용했습니다.</p>
+            </div>
+            <div class="eng-step">
+              <h4>04 VALIDATION</h4>
+              <p>CoachFit PR #89 이후 외부 액션 없는 안정 배포를 유지했으며, CampusRun은 10/16 축제 부스 전시 빌드에서 120fps 타깃으로 안정 구동했습니다.</p>
+            </div>
+          </div>
+          <div class="eng-panel-foot">
+            <span>관련 커밋: <code>4fb5e17</code> (OpenSSH) · <code>feature/optimize-pools</code></span>
+            <a href="case-study/campusrun.html#sec-trouble">CampusRun Case Study 보기 →</a>
+          </div>
+        </article>
       </div>
     </section>
 
-    <!-- ======================== 04. TECH STACK ======================== -->
-    <section id="skills">
+    <!-- ======================== 04. SKILLS ======================== -->
+    <section id="skills" class="band">
       <div class="container">
-        <div class="section-header">
-          <div>
-            <div class="section-kicker">04 / TECH STACK &amp; EVIDENCE</div>
-            <h2 class="section-title">로고 나열이 아닌 ‘실제 적용 근거’ 중심의 기술 스택</h2>
-            <p class="section-desc">
-              모든 기술은 실제 프로젝트에서 어떤 문제를 해결하기 위해 선택했고, 무엇을 직접 구현했는지 연결해 제시합니다.
-            </p>
-          </div>
+        <div class="sec-head">
+          <div class="sec-num">03 / SKILLS</div>
+          <h2 class="sec-title">실제 프로젝트에서 사용한 기술과 근거</h2>
+          <p class="sec-desc">아이콘을 나열하는 대신, 각 기술을 어느 프로젝트의 어떤 문제 해결에 적용했는지 함께 적었습니다.</p>
         </div>
 
-        <!-- Interactive Fanned Skill Card Deck (inspired by kimsohea.github.io) -->
-        <div class="card-deck-stage">
-          <div class="deck-header">
-            <strong style="font-size:14px;">Interactive Skill Deck — 카드를 클릭하면 아래 프로젝트 적용 근거가 강조됩니다</strong>
-            <span>06 CORE DOMAINS · CLICK OR HOVER</span>
+        <div class="skills-list">
+          <div class="skill-row">
+            <div class="skill-cat">Backend &amp; API</div>
+            <div class="skill-names">Python · FastAPI · Java Spring MVC · Express</div>
+            <div class="skill-proof">CoachFit 단일 통합 API(JWT·Bcrypt·Pydantic v2), BookStore Spring MVC 계층형 CRUD·전역 예외 처리, Spiko DeepL 번역 프록시 서버 구축.</div>
           </div>
-          <div class="skill-deck" role="tablist" aria-label="기술 스택 카드 덱">
-            <button type="button" class="deck-card active" data-stack-target="stack-backend" style="--rot:-11deg; --ty:16px;">
-              <div class="deck-card-top"><span>01</span><span>♠</span></div>
-              <div>
-                <div class="deck-card-title">FastAPI</div>
-                <div class="deck-card-sub">Python · Pydantic v2 · REST</div>
-              </div>
-              <div class="deck-card-foot">CoachFit :8000</div>
-            </button>
-            <button type="button" class="deck-card" data-stack-target="stack-db" style="--rot:-6deg; --ty:6px;">
-              <div class="deck-card-top"><span>02</span><span>♦</span></div>
-              <div>
-                <div class="deck-card-title">PostgreSQL</div>
-                <div class="deck-card-sub">SQLAlchemy · Multi-tenant</div>
-              </div>
-              <div class="deck-card-foot">4-Table ERD</div>
-            </button>
-            <button type="button" class="deck-card" data-stack-target="stack-mobile" style="--rot:-2deg; --ty:0px;">
-              <div class="deck-card-top"><span>03</span><span>♣</span></div>
-              <div>
-                <div class="deck-card-title">Flutter</div>
-                <div class="deck-card-sub">Dart · Riverpod · Canvas</div>
-              </div>
-              <div class="deck-card-foot">446 Tests Pass</div>
-            </button>
-            <button type="button" class="deck-card" data-stack-target="stack-ai" style="--rot:2deg; --ty:0px;">
-              <div class="deck-card-top"><span>04</span><span>♥</span></div>
-              <div>
-                <div class="deck-card-title">Bedrock &amp; MCP</div>
-                <div class="deck-card-sub">Multi-LLM · FastMCP</div>
-              </div>
-              <div class="deck-card-foot">15ms Fallback</div>
-            </button>
-            <button type="button" class="deck-card" data-stack-target="stack-game" style="--rot:6deg; --ty:6px;">
-              <div class="deck-card-top"><span>05</span><span>♠</span></div>
-              <div>
-                <div class="deck-card-title">Unity 6</div>
-                <div class="deck-card-sub">C# · URP · Object Pool</div>
-              </div>
-              <div class="deck-card-foot">120fps Exhibition</div>
-            </button>
-            <button type="button" class="deck-card" data-stack-target="stack-devops" style="--rot:11deg; --ty:16px;">
-              <div class="deck-card-top"><span>06</span><span>♦</span></div>
-              <div>
-                <div class="deck-card-title">AWS &amp; CI/CD</div>
-                <div class="deck-card-sub">EC2 · GitHub Actions</div>
-              </div>
-              <div class="deck-card-foot">OpenSSH Auto</div>
-            </button>
+          <div class="skill-row">
+            <div class="skill-cat">Database &amp; ORM</div>
+            <div class="skill-names">PostgreSQL · SQLite · SQLAlchemy · JDBC</div>
+            <div class="skill-proof">사용자별 격리(<code>user_id</code> FK) 4개 테이블 ORM 설계 및 <code>DATABASE_URL</code> 환경변수로 로컬(SQLite)/운영(PostgreSQL) 무설정 전환 구현.</div>
           </div>
-        </div>
-
-        <div class="stack-grid">
-          <div id="stack-backend" class="stack-row is-highlighted">
-            <div class="stack-cat">BACKEND &amp; API</div>
-            <div class="stack-tech">Python · FastAPI · Pydantic v2</div>
-            <div class="stack-evidence">
-              <strong>CoachFit:</strong> 인증(JWT+Bcrypt)·운동기록 CRUD·주간 통계·AI 코칭 통합 REST API 서버 구축.
-              Java+Python 이원화 오버엔지니어링을 해소하고 1GB RAM EC2에 최적화하기 위해 선택(ADR-0004).
-            </div>
+          <div class="skill-row">
+            <div class="skill-cat">Mobile &amp; UI</div>
+            <div class="skill-names">Flutter 3.x · Dart · Riverpod · CustomPaint</div>
+            <div class="skill-proof">CoachFit 3D 다중 오버레이 근육 맵·기간별 볼륨 차트, Slay the Flutter 4계층 단방향 상태 관리 및 CustomPaint DAG 맵 렌더링 구현.</div>
           </div>
-
-          <div id="stack-db" class="stack-row">
-            <div class="stack-cat">DATABASE &amp; ORM</div>
-            <div class="stack-tech">PostgreSQL · SQLite · SQLAlchemy · JDBC</div>
-            <div class="stack-evidence">
-              <strong>CoachFit / BookStore:</strong> 사용자별 다중 테넌시 격리(<code>user_id</code> FK) 4개 테이블 ORM 설계 및 환경변수(<code>DATABASE_URL</code>) 기반 개발(SQLite)/운영(PostgreSQL) 무설정 전환 구현.
-            </div>
+          <div class="skill-row">
+            <div class="skill-cat">AI &amp; Agent</div>
+            <div class="skill-names">AWS Bedrock · FastMCP · PyMuPDF</div>
+            <div class="skill-proof">작업별 멀티 LLM 라우팅(Haiku 루틴 / Sonnet 1:1 채팅), 비용 가드·규칙 폴백, FastMCP 기반 PDF 추출 서버 3종 툴 구현.</div>
           </div>
-
-          <div id="stack-mobile" class="stack-row">
-            <div class="stack-cat">MOBILE &amp; FRONTEND</div>
-            <div class="stack-tech">Flutter 3.x · Dart · Riverpod · CustomPaint</div>
-            <div class="stack-evidence">
-              <strong>CoachFit / Slay the Flutter / Spiko:</strong> AMOLED 다크 테마 3D 다중 오버레이 근육 맵, <code>fl_chart</code> 주간·월간 볼륨 차트, 4계층 단방향 상태 관리 및 <code>CustomPaint</code> DAG 맵 렌더링 구현.
-            </div>
+          <div class="skill-row">
+            <div class="skill-cat">Game &amp; Graphics</div>
+            <div class="skill-names">Unity 6 · C# · URP · New Input System</div>
+            <div class="skill-proof">CampusRun 1×1 그리드 홉 이동, 절차적 무한 레인 스포너, <code>GameEvents</code> 이벤트 버스, 오브젝트 풀링 및 로컬 TOP 5 랭킹 구현.</div>
           </div>
-
-          <div id="stack-ai" class="stack-row">
-            <div class="stack-cat">AI &amp; AGENT</div>
-            <div class="stack-tech">AWS Bedrock · FastMCP · PyMuPDF</div>
-            <div class="stack-evidence">
-              <strong>CoachFit / PDF MCP:</strong> 작업 복잡도별 멀티 LLM 라우팅(Haiku 정형 JSON / Sonnet 1:1 채팅), 비용 보호(<code>AiRateLimiter</code>·SHA-256 캐시), FastMCP 기반 PDF 도구 서버 3종 구현.
-            </div>
-          </div>
-
-          <div id="stack-game" class="stack-row">
-            <div class="stack-cat">GAME &amp; GRAPHICS</div>
-            <div class="stack-tech">Unity 6 · C# · URP · New Input System</div>
-            <div class="stack-evidence">
-              <strong>지각 5분전(CampusRun):</strong> 1×1 그리드 홉 이동, 절차적 무한 레인 스포너(<code>LaneManager</code>), Event-Driven <code>GameEvents</code>, Vehicle/Track 오브젝트 풀링 및 로컬 TOP 5 랭킹 구현.
-            </div>
-          </div>
-
-          <div id="stack-devops" class="stack-row">
-            <div class="stack-cat">DEVOPS &amp; QUALITY</div>
-            <div class="stack-tech">AWS EC2 · GitHub Actions · pytest · flutter_test</div>
-            <div class="stack-evidence">
-              <strong>전 프로젝트 공통:</strong> GitHub Actions OpenSSH 자동 배포 + <code>/health</code> 검증, PR 기반 브랜치 전략(CoachFit 96 PR), Slay the Flutter 446개 자동화 테스트 &amp; 정적 분석 경고 0건 유지.
-            </div>
+          <div class="skill-row">
+            <div class="skill-cat">Infra &amp; Quality</div>
+            <div class="skill-names">AWS EC2 · GitHub Actions · pytest · flutter_test</div>
+            <div class="skill-proof">OpenSSH EC2 자동 배포 + 헬스체크, PR 96건 기반 브랜치 협업, 446개 자동화 테스트 전량 통과 및 정적 분석 경고 0건 유지.</div>
           </div>
         </div>
       </div>
     </section>
 
     <!-- ======================== 05. ABOUT ======================== -->
-    <section id="about">
+    <section id="about" class="band">
       <div class="container">
-        <div class="section-header">
-          <div>
-            <div class="section-kicker">05 / ABOUT</div>
-            <h2 class="section-title">“누구인가?”보다 “어떻게 일하고 성장하는가?”</h2>
-            <p class="section-desc">
-              기능을 빠르게 만드는 것에 그치지 않고, 팀과 평가자가 기술적 판단을 검증할 수 있도록 문서·테스트·자동화로 근거를 남깁니다.
-            </p>
-          </div>
+        <div class="sec-head">
+          <div class="sec-num">04 / ABOUT</div>
+          <h2 class="sec-title">어떻게 일하고, 어떻게 검증하는가</h2>
         </div>
 
-        <div class="about-grid">
-          <div class="principles-grid">
-            <div class="principle-card">
-              <div class="p-tag">01 · IDENTITY</div>
-              <h3>화면과 서버를 함께 보는 문제 해결자</h3>
-              <p>
-                클라이언트 UX(3D 근육 맵, 1분 축제 게임 루프)와 서버 아키텍처(단일 백엔드 통합, API 비용 가드)를 함께 설계해 병목 없는 사용자 경험을 만듭니다.
-              </p>
-            </div>
-            <div class="principle-card">
-              <div class="p-tag">02 · METHOD</div>
-              <h3>ADR과 테스트로 근거를 남기는 개발</h3>
-              <p>
-                “왜 이 기술을 골랐는가?”를 ADR 문서로 기록하고, 순수 도메인 분리와 자동화 테스트(446건)로 변경에 안전한 코드베이스를 유지합니다.
-              </p>
-            </div>
-            <div class="principle-card">
-              <div class="p-tag">03 · COLLABORATION</div>
-              <h3>PR·브랜치 규칙 기반의 충돌 없는 협업</h3>
-              <p>
-                2인 캡스톤(96 PR)과 4인 게임 전시 팀에서 <code>main</code> 보호·기능 브랜치·역할별 디렉토리 분리 규칙을 주도해 일정 내 안정적인 릴리즈를 완수했습니다.
-              </p>
-            </div>
-            <div class="principle-card">
-              <div class="p-tag">04 · GROWTH</div>
-              <h3>한계(Known Gap)를 정직하게 마주하는 태도</h3>
-              <p>
-                오프라인 쓰기 큐 부재(CoachFit <code>offline-e2e-test.md</code>)나 프로토타입 한계(Spiko)를 숨기지 않고 명시하며, 다음 개선 과제로 구체화합니다.
-              </p>
-            </div>
+        <div class="about-layout">
+          <div class="about-prose">
+            <p>
+              화려한 기능을 많이 얹기보다, <strong>실제 제약 조건 안에서 끝까지 돌아가는 구조</strong>를 만드는 데 집중합니다.
+              AWS 프리티어 1GB 메모리 한계 때문에 서버 구조를 단일화했던 CoachFit, 위젯과 규칙을 분리해 446개 테스트를 채운 Slay the Flutter,
+              축제 현장에서 1분 안에 웃고 다시 도전하게 만든 지각 5분전 모두 같은 태도로 접근했습니다.
+            </p>
+            <p>
+              아직 미구현된 부분(CoachFit 오프라인 쓰기 큐, Spiko AI 채팅 프로토타입 단계 등)을 숨기지 않고
+              <code>Known Gap</code>으로 문서에 남기는 습관 역시 팀과 평가자 모두에게 신뢰를 주는 기본이라고 생각합니다.
+            </p>
+
+            <ul class="principles-list">
+              <li>
+                <strong>결정에는 근거를 남깁니다</strong>
+                중요한 기술 선택마다 대안과 기각 이유를 ADR 문서로 정리해 팀원과 공유합니다.
+              </li>
+              <li>
+                <strong>협업의 충돌을 구조로 줄입니다</strong>
+                <code>main</code> 보호, 기능 브랜치, PR 리뷰(96건), 이벤트 버스 분리로 2인·4인 팀 일정 내에 안정적으로 릴리즈했습니다.
+              </li>
+            </ul>
           </div>
 
-          <aside class="timeline-card" aria-label="학력 및 주요 활동 타임라인">
-            <h3>Education &amp; Milestones</h3>
-            <ol class="timeline">
-              <li>
-                <div class="tl-date">2026.11 · ACADEMIC PAPER</div>
+          <ol class="timeline" aria-label="학력 및 주요 마일스톤">
+            <li>
+              <div class="tl-date">2026. 11</div>
+              <div>
                 <div class="tl-title">KAICTS 2026 학술대회 구두발표(Oral) 논문</div>
                 <div class="tl-desc">「CoachFit: 생성형 AI와 3D 근육 시각화를 결합한 하이브리드 웨이트 트레이닝 코칭 플랫폼」 공동 저자 (윤희호, 강민권, 지도교수 안해리)</div>
-              </li>
-              <li>
-                <div class="tl-date">2026.10 · EXHIBITION</div>
+              </div>
+            </li>
+            <li>
+              <div class="tl-date">2026. 10</div>
+              <div>
                 <div class="tl-title">신구대학교 소프트웨어학과 축제 부스 전시</div>
-                <div class="tl-desc">Unity 6 3D 아케이드 「지각 5분전(CampusRun)」 4인 팀 메인 개발자(Core)로 전시 빌드 릴리즈</div>
-              </li>
-              <li>
-                <div class="tl-date">2026.05 – 06 · ARCHITECTURE &amp; TDD</div>
-                <div class="tl-title">Slay the Flutter 4계층 아키텍처 &amp; 446 테스트 완주</div>
-                <div class="tl-desc">ADR 5건 문서화, CustomPaint DAG 맵 설계, <code>flutter analyze</code> 경고 0건 달성</div>
-              </li>
-              <li>
-                <div class="tl-date">2022.03 – 현재 · EDUCATION</div>
+                <div class="tl-desc">Unity 6 3D 아케이드 「지각 5분전(CampusRun)」 4인 팀 메인 개발자(Core)로 10/16 부스 전시 빌드 완성</div>
+              </div>
+            </li>
+            <li>
+              <div class="tl-date">2026. 05 – 06</div>
+              <div>
+                <div class="tl-title">Slay the Flutter 아키텍처 &amp; 446 테스트 완주</div>
+                <div class="tl-desc">4계층 단방향 구조, ADR 5건 문서화, <code>flutter analyze</code> 경고 0건 달성</div>
+              </div>
+            </li>
+            <li>
+              <div class="tl-date">2022. 03 – 현재</div>
+              <div>
                 <div class="tl-title">신구대학교 컴퓨터소프트웨어과 재학</div>
-                <div class="tl-desc">학번 2022136043 · 웹 백엔드(Spring/FastAPI), 모바일(Flutter), 클라우드(AWS), 게임(Unity) 전공 프로젝트 수행</div>
-              </li>
-            </ol>
-          </aside>
+                <div class="tl-desc">학번 2022136043 · 웹 백엔드(FastAPI·Spring), 모바일(Flutter), 클라우드(AWS), 게임(Unity) 전공 수행</div>
+              </div>
+            </li>
+          </ol>
         </div>
       </div>
     </section>
 
     <!-- ======================== 06. CONTACT ======================== -->
-    <section id="contact">
+    <section id="contact" class="band">
       <div class="container">
-        <div class="contact-box">
+        <div class="contact-layout">
           <div>
-            <div class="section-kicker">06 / CONTACT</div>
-            <h2>프로젝트와 기술적 의사결정에 대해 이야기 나누고 싶습니다.</h2>
-            <p>
-              포트폴리오에 정리된 모든 프로젝트의 코드·ADR·테스트·발표 자료는 GitHub 저장소와 제출용 PDF에서 직접 검증하실 수 있습니다.
+            <div class="sec-num">05 / CONTACT</div>
+            <h2 class="sec-title">프로젝트와 설계 경험에 대해<br />편하게 이야기 나누고 싶습니다.</h2>
+            <p class="sec-desc" style="margin-bottom:28px;">
+              소개된 모든 프로젝트의 코드·ADR·테스트·시연 영상은 GitHub 저장소와 제출용 PDF에서 직접 확인하실 수 있습니다.
             </p>
-            <div class="hero-cta" style="margin-bottom:0;">
+            <div class="hero-actions">
               <button id="copyEmailBtn" class="btn btn-primary" type="button" data-email="kang834130@gmail.com">이메일 주소 복사</button>
-              <a href="assets/2022136043_강민권_개발자_포트폴리오_기말과제.pdf" class="btn btn-secondary" download>제출용 PDF 다운로드 ↓</a>
+              <a href="assets/2022136043_강민권_개발자_포트폴리오_기말과제.pdf" class="btn btn-outline" download>포트폴리오 PDF 다운로드 ↓</a>
             </div>
           </div>
 
-          <div class="contact-links">
-            <a href="mailto:kang834130@gmail.com" class="contact-item">
-              <div>
-                <small>EMAIL</small>
-                <strong>kang834130@gmail.com</strong>
-              </div>
+          <div class="contact-list">
+            <a href="mailto:kang834130@gmail.com" class="contact-link">
+              <div><small>EMAIL</small><strong>kang834130@gmail.com</strong></div>
               <span aria-hidden="true">↗</span>
             </a>
-            <a href="https://github.com/kang3019" target="_blank" rel="noopener noreferrer" class="contact-item">
-              <div>
-                <small>GITHUB</small>
-                <strong>github.com/kang3019</strong>
-              </div>
+            <a href="https://github.com/kang3019" target="_blank" rel="noopener noreferrer" class="contact-link">
+              <div><small>GITHUB</small><strong>github.com/kang3019</strong></div>
               <span aria-hidden="true">↗</span>
             </a>
-            <a href="https://kang3019.github.io/coach-fit/" target="_blank" rel="noopener noreferrer" class="contact-item">
-              <div>
-                <small>COACHFIT DOCS PORTAL</small>
-                <strong>kang3019.github.io/coach-fit</strong>
-              </div>
+            <a href="https://kang3019.github.io/coach-fit/" target="_blank" rel="noopener noreferrer" class="contact-link">
+              <div><small>COACHFIT DOCS</small><strong>kang3019.github.io/coach-fit</strong></div>
               <span aria-hidden="true">↗</span>
             </a>
-            <a href="case-study/coachfit.html" class="contact-item">
-              <div>
-                <small>FEATURED CASE STUDY</small>
-                <strong>CoachFit 10단계 상세 사례 연구</strong>
-              </div>
+            <a href="case-study/coachfit.html" class="contact-link">
+              <div><small>CASE STUDY 01</small><strong>CoachFit 10단계 상세 사례 연구</strong></div>
               <span aria-hidden="true">→</span>
             </a>
           </div>
@@ -881,27 +665,15 @@ Ranking: Local TOP 5 + Firebase Leaderboard Setup</pre>
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div>© 2026 Kang Min-gwon (강민권 · 신구대학교 컴퓨터소프트웨어과 2022136043). Built with semantic HTML, CSS &amp; vanilla JS.</div>
-      <div>Verified facts only · Responsive &amp; Keyboard Accessible</div>
+      <div>© 2026 Kang Min Gwon (강민권 · 신구대학교 컴퓨터소프트웨어과 2022136043)</div>
+      <div>Verified code, real demos &amp; honest documentation.</div>
     </div>
   </footer>
 
-  <!-- Quick Preview Modal (inspired by jungjooo.github.io) -->
-  <div id="previewModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
-    <div class="modal-dialog">
-      <div class="modal-head">
-        <div>
-          <span id="modalBadge" class="pill pill-mint">CASE STUDY PREVIEW</span>
-          <h3 id="modalTitle">프로젝트 요약</h3>
-        </div>
-        <button id="modalCloseBtn" class="icon-btn" type="button" aria-label="미리보기 닫기">✕</button>
-      </div>
-      <div id="modalContent" class="modal-body-grid"></div>
-      <div style="display:flex; gap:10px; justify-content:flex-end; flex-wrap:wrap;">
-        <a id="modalGithubLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm">GitHub 저장소 ↗</a>
-        <a id="modalDetailLink" href="#" class="btn btn-primary btn-sm">10단계 Case Study 전문 보기 →</a>
-      </div>
-    </div>
+  <!-- Image Lightbox -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="화면 크게 보기" hidden>
+    <button id="lightboxClose" class="lightbox-close" type="button" aria-label="닫기">✕</button>
+    <img id="lightboxImg" src="" alt="" />
   </div>
 
   <div id="toast" class="toast" role="status" aria-live="polite"></div>

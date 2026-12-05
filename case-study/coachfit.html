@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Case Study 01: CoachFit | 강민권 Portfolio</title>
+  <title>Case Study 01: CoachFit — 강민권 Portfolio</title>
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
   <link rel="stylesheet" href="../styles.css" />
@@ -14,23 +14,22 @@
   <header class="site-header">
     <div class="container header-inner">
       <a href="../index.html" class="brand">
-        <span class="brand-mark">KM</span>
-        <span>kang.dev</span>
-        <span class="brand-sub">/ case-study</span>
+        <span class="brand-mono">KM</span>
+        <span>Kang Min Gwon</span>
       </a>
       <nav aria-label="상세 페이지 메뉴">
         <ul class="nav-links">
           <li><a href="../index.html#home">Home</a></li>
           <li><a href="../index.html#projects" class="active">Projects</a></li>
           <li><a href="../index.html#engineering">Engineering</a></li>
-          <li><a href="../index.html#skills">Tech Stack</a></li>
+          <li><a href="../index.html#skills">Skills</a></li>
           <li><a href="../index.html#about">About</a></li>
           <li><a href="../index.html#contact">Contact</a></li>
         </ul>
       </nav>
       <div class="header-actions">
-        <a href="https://github.com/kang3019/coach-fit" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm">GitHub ↗</a>
         <button id="themeToggle" class="icon-btn" type="button" aria-label="테마 전환"></button>
+        <a href="https://github.com/kang3019/coach-fit" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">GitHub ↗</a>
       </div>
     </div>
   </header>
@@ -41,37 +40,34 @@
         <div class="breadcrumb">
           <a href="../index.html">Home</a> <span>/</span>
           <a href="../index.html#projects">Projects</a> <span>/</span>
-          <span>CoachFit Case Study</span>
+          <span>CoachFit</span>
         </div>
-        <div>
-          <span class="pill pill-mint">CASE STUDY 01 · FULL-STACK / AI BACKEND</span>
-          <span class="pill pill-accent" style="margin-left:6px;">KAICTS 2026 Oral 논문</span>
-        </div>
-        <h1 class="cs-title">CoachFit — 생성형 AI와 3D 근육 시각화를 결합한 하이브리드 웨이트 트레이닝 코칭 플랫폼</h1>
-        <p class="cs-subtitle">
+        <h1 class="cs-title">CoachFit — 생성형 AI와 3D 근육 시각화를 결합한 하이브리드 웨이트 코칭 플랫폼</h1>
+        <p class="cs-lead">
           저사양 클라우드(AWS EC2 t2.micro, RAM 1GB)와 제한된 학생 프로젝트 예산 환경에서
           Java+Python 이원화 서버를 FastAPI 단일 백엔드로 통합하고, 멀티 LLM 라우팅·비용 보호 가드·무중단 규칙 기반 폴백을 구축한 사례입니다.
         </p>
 
-        <div class="hero-cta" style="margin-bottom:0;">
+        <div class="hero-actions">
           <a href="https://github.com/kang3019/coach-fit" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">GitHub 저장소 ↗</a>
-          <a href="https://kang3019.github.io/coach-fit/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">프로젝트 문서 포털 ↗</a>
-          <a href="../index.html#projects" class="btn btn-ghost btn-sm">← 프로젝트 목록</a>
+          <a href="https://kang3019.github.io/coach-fit/" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">문서 포털 ↗</a>
+          <a href="../index.html#projects" class="btn btn-outline btn-sm">← 프로젝트 목록</a>
         </div>
 
-        <div class="cs-meta-grid">
-          <div class="cs-meta-box"><span>TEAM &amp; ROLE</span><strong>2인 팀 (윤희호, 강민권) · Full-Stack &amp; CI/CD</strong></div>
-          <div class="cs-meta-box"><span>CONTRIBUTION</span><strong>강민권 122커밋 / PR 96건 참여</strong></div>
-          <div class="cs-meta-box"><span>CORE STACK</span><strong>FastAPI · Flutter · PostgreSQL · Bedrock</strong></div>
-          <div class="cs-meta-box"><span>ACHIEVEMENT</span><strong>KAICTS 2026 학술대회 구두발표(Oral)</strong></div>
+        <div class="cs-meta">
+          <div><span>TEAM</span><strong>2인 팀 (윤희호, 강민권)</strong></div>
+          <div><span>MY CONTRIBUTION</span><strong>강민권 122커밋 / PR 96건 참여</strong></div>
+          <div><span>STACK</span><strong>FastAPI · Flutter · PostgreSQL · Bedrock</strong></div>
+          <div><span>ACHIEVEMENT</span><strong>KAICTS 2026 구두발표(Oral) 논문</strong></div>
         </div>
       </div>
     </section>
 
     <div class="container cs-layout">
       <aside class="cs-toc" aria-label="사례 연구 목차">
-        <div class="cs-toc-title">10-STEP CASE STUDY</div>
+        <div class="cs-toc-title">CASE STUDY</div>
         <ol>
+          <li><a href="#sec-demo">00. 실제 구동 영상 · 화면</a></li>
           <li><a href="#sec-overview">01. Overview &amp; Problem</a></li>
           <li><a href="#sec-role">02. My Role (기여 분리)</a></li>
           <li><a href="#sec-arch">03. System Architecture</a></li>
@@ -85,15 +81,46 @@
         </ol>
       </aside>
 
-      <div class="cs-content">
-        <!-- 01 -->
-        <article id="sec-overview" class="cs-section">
-          <div class="cs-section-num">01 / OVERVIEW &amp; PROBLEM</div>
+      <div class="cs-body">
+        <article id="sec-demo" class="cs-block">
+          <div class="cs-label">00 / LIVE DEMO &amp; REAL SCREENS</div>
+          <h2>실제 배포 앱 구동 영상 및 핵심 화면</h2>
+          <div class="media-stage" style="margin-top:14px;">
+            <div class="media-viewport">
+              <div class="media-pane active" data-pane="video">
+                <video src="../assets/media/coachfit-demo.mp4" poster="../assets/media/coachfit_poster.jpg" autoplay muted loop playsinline controls preload="metadata"></video>
+              </div>
+              <div class="media-pane" data-pane="home">
+                <div class="phone-pair">
+                  <img src="../assets/media/coachfit_home.jpg" alt="CoachFit 홈 및 3D 근육 해부도" class="phone-shot zoomable" />
+                  <img src="../assets/media/coachfit_routine.jpg" alt="CoachFit 추천 루틴 화면" class="phone-shot zoomable" />
+                </div>
+              </div>
+              <div class="media-pane" data-pane="stats">
+                <div class="phone-pair">
+                  <img src="../assets/media/coachfit_stats.jpg" alt="CoachFit 3개월 성장 통계" class="phone-shot zoomable" />
+                  <img src="../assets/media/coachfit_chat.jpg" alt="CoachFit AI 1:1 코칭 채팅" class="phone-shot zoomable" />
+                </div>
+              </div>
+            </div>
+            <div class="media-controls">
+              <div class="media-tabs" role="tablist">
+                <button type="button" class="media-tab" role="tab" aria-selected="true" data-target="video">▶ 구동 영상</button>
+                <button type="button" class="media-tab" role="tab" aria-selected="false" data-target="home">홈 · 3D 근육맵</button>
+                <button type="button" class="media-tab" role="tab" aria-selected="false" data-target="stats">통계 · AI 코칭</button>
+              </div>
+              <span class="media-caption">이미지 클릭 시 크게 보기</span>
+            </div>
+          </div>
+        </article>
+
+        <article id="sec-overview" class="cs-block">
+          <div class="cs-label">01 / OVERVIEW &amp; PROBLEM</div>
           <h2>왜 CoachFit을 설계했는가?</h2>
           <p>
             기존 웨이트 트레이닝 앱은 고정 루틴이나 텍스트 위주 종목 목록에 의존해 개인별 체성분(골격근량·체지방률) 변화와 최근 수행 볼륨을 반영하기 어렵고,
             운동 시 자극되는 타겟 근육을 직관적으로 파악하기 힘들었습니다. 반대로 생성형 AI(LLM)를 단순 연동하면
-            <strong>① 호출 빈도에 따른 과금 폭증 ② 토큰 생성 응답 지연 ③ API 키·할당량 장애 시 기능 전면 중단</strong>이라는 세 가지 현실적 제약이 발생합니다.
+            <strong>① 호출 빈도에 따른 과금 폭증 ② 토큰 생성 응답 지연 ③ API 키·할당량 장애 시 기능 전면 중단</strong>이라는 현실적 제약이 발생합니다.
           </p>
           <p>
             CoachFit은 실제 3D 인체 해부도 다중 오버레이로 추천 루틴의 주동근·협응근을 실시간 점등하는 Flutter 클라이언트와,
@@ -101,12 +128,11 @@
           </p>
         </article>
 
-        <!-- 02 -->
-        <article id="sec-role" class="cs-section">
-          <div class="cs-section-num">02 / MY ROLE</div>
+        <article id="sec-role" class="cs-block">
+          <div class="cs-label">02 / MY ROLE</div>
           <h2>팀 전체 작업과 본인 직접 구현 범위 분리</h2>
           <div class="two-col">
-            <div class="info-panel">
+            <div class="panel">
               <h3>팀 프로젝트 전체 범위 (2인 팀)</h3>
               <ul>
                 <li>Flutter 3.x 크로스플랫폼 앱 (홈·루틴/AI·기록·통계·커뮤니티 5탭)</li>
@@ -115,148 +141,90 @@
                 <li>AWS EC2 t2.micro 배포 및 KAICTS 2026 학술대회 논문 투고</li>
               </ul>
             </div>
-            <div class="info-panel" style="border-left: 3px solid var(--mint);">
+            <div class="panel">
               <h3>강민권 직접 구현·기여 범위 (122커밋 / PR 96건)</h3>
               <ul>
                 <li><strong>아키텍처 통합(ADR-0004):</strong> Java+Python 이원화 해소 및 FastAPI 단일 서버·Flutter API 엔드포인트 통합</li>
                 <li><strong>클라이언트 고도화:</strong> 주간·월간·3개월 기간별 볼륨 차트, 운동·신체측정 입력 범위 검증 및 <code>PUT</code> 수정 API 연동</li>
                 <li><strong>세션·폴백 안정화:</strong> 루틴 로드 실패 방지 세션 자동 복구 및 목표별 스마트 폴백 루틴 연동</li>
-                <li><strong>CI/CD &amp; 배포:</strong> GitHub Actions Flutter CI 버전 고정, <code>appleboy/drone-ssh</code> 장애 우회 OpenSSH 직접 배포 전환(<code>deploy.yml</code>)</li>
-                <li><strong>학술·발표 산출물:</strong> KAICTS 2026 공동 논문 집필, 인터랙티브 웹 슬라이드 및 GitHub Pages 문서 포털 구축</li>
+                <li><strong>CI/CD 배포:</strong> GitHub Actions Flutter 버전 고정, <code>appleboy/drone-ssh</code> 장애 우회 OpenSSH 직접 배포 전환(<code>deploy.yml</code>)</li>
+                <li><strong>학술·발표:</strong> KAICTS 2026 공동 논문 집필 및 GitHub Pages 문서 포털 구축</li>
               </ul>
             </div>
           </div>
         </article>
 
-        <!-- 03 -->
-        <article id="sec-arch" class="cs-section">
-          <div class="cs-section-num">03 / SYSTEM ARCHITECTURE</div>
+        <article id="sec-arch" class="cs-block">
+          <div class="cs-label">03 / SYSTEM ARCHITECTURE</div>
           <h2>요청 흐름과 컴포넌트 책임 중심의 시스템 아키텍처</h2>
-          <p>
-            단일 FastAPI 서버(포트 8000)가 REST API, JWT 인증, AI 비용 보호 가드, 멀티 LLM 라우터, 규칙 기반 폴백, 그리고 Flutter 정적 웹 빌드(<code>static/</code>) 서빙을 모두 담당합니다.
-          </p>
+          <p>단일 FastAPI 서버(포트 8000)가 REST API, JWT 인증, AI 비용 보호 가드, 멀티 LLM 라우터, 규칙 기반 폴백, 그리고 Flutter 정적 웹 빌드(<code>static/</code>) 서빙을 모두 담당합니다.</p>
           <div class="diagram-wrap">
-            <svg viewBox="0 0 820 270" fill="none" role="img" aria-label="CoachFit 단일 백엔드 통합 아키텍처 다이어그램">
-              <!-- Client -->
-              <rect x="14" y="75" width="150" height="120" rx="12" fill="#151C2C" stroke="#10E5A0" stroke-width="1.8"/>
-              <text x="89" y="102" text-anchor="middle" fill="#10E5A0" font-size="11" font-weight="700">CLIENT (Flutter 3.x)</text>
-              <text x="89" y="124" text-anchor="middle" fill="#F1F5F9" font-size="12" font-weight="700">Android · iOS · Web</text>
-              <text x="89" y="146" text-anchor="middle" fill="#94A3B8" font-size="10">3D 다중 오버레이 근육맵</text>
-              <text x="89" y="163" text-anchor="middle" fill="#94A3B8" font-size="10">fl_chart 볼륨 · JWT 캐시</text>
-              <text x="89" y="180" text-anchor="middle" fill="#64748B" font-size="9.5">Bearer Token Header</text>
+            <svg viewBox="0 0 820 250" fill="none" role="img" aria-label="CoachFit 단일 백엔드 통합 아키텍처 다이어그램">
+              <rect x="14" y="65" width="150" height="120" rx="10" fill="#13161E" stroke="#38BDF8" stroke-width="1.5"/>
+              <text x="89" y="92" text-anchor="middle" fill="#38BDF8" font-size="10.5" font-weight="700">CLIENT (Flutter 3.x)</text>
+              <text x="89" y="114" text-anchor="middle" fill="#F4F5F7" font-size="12" font-weight="700">Android · iOS · Web</text>
+              <text x="89" y="136" text-anchor="middle" fill="#9CA3AF" font-size="10">3D 다중 오버레이 근육맵</text>
+              <text x="89" y="153" text-anchor="middle" fill="#9CA3AF" font-size="10">fl_chart · Bearer JWT</text>
 
-              <path d="M166 135 H208" stroke="#10E5A0" stroke-width="2"/>
-              <polygon points="208,130 218,135 208,140" fill="#10E5A0"/>
+              <path d="M166 125 H208" stroke="#9CA3AF" stroke-width="1.6"/>
+              <polygon points="208,120 218,125 208,130" fill="#9CA3AF"/>
 
-              <!-- FastAPI Container -->
-              <rect x="220" y="18" width="356" height="234" rx="14" fill="#13192B" stroke="#7C6CFF" stroke-width="2"/>
-              <text x="398" y="42" text-anchor="middle" fill="#A5B4FC" font-size="11.5" font-weight="800">AWS EC2 t2.micro (1GB RAM) · FastAPI 단일 서버 (:8000)</text>
+              <rect x="220" y="14" width="356" height="222" rx="12" fill="#13161E" stroke="rgba(255,255,255,0.22)" stroke-width="1.5"/>
+              <text x="398" y="38" text-anchor="middle" fill="#F4F5F7" font-size="11.5" font-weight="700">AWS EC2 t2.micro (1GB RAM) · FastAPI 단일 서버 (:8000)</text>
 
-              <rect x="238" y="58" width="150" height="76" rx="10" fill="#1E253B" stroke="#60A5FA" stroke-width="1.3"/>
-              <text x="313" y="80" text-anchor="middle" fill="#DBEAFE" font-size="11" font-weight="700">Auth &amp; CRUD Layer</text>
-              <text x="313" y="98" text-anchor="middle" fill="#94A3B8" font-size="9.5">JWT + Bcrypt · Pydantic v2</text>
-              <text x="313" y="114" text-anchor="middle" fill="#94A3B8" font-size="9.5">운동·체성분·프로필 격리</text>
+              <rect x="238" y="54" width="150" height="72" rx="8" fill="#1B1F2A" stroke="rgba(255,255,255,0.14)"/>
+              <text x="313" y="76" text-anchor="middle" fill="#F4F5F7" font-size="11" font-weight="700">Auth &amp; CRUD Layer</text>
+              <text x="313" y="95" text-anchor="middle" fill="#9CA3AF" font-size="9.5">JWT + Bcrypt · Pydantic v2</text>
+              <text x="313" y="111" text-anchor="middle" fill="#9CA3AF" font-size="9.5">운동·체성분·프로필 격리</text>
 
-              <rect x="408" y="58" width="150" height="76" rx="10" fill="#1E253B" stroke="#10E5A0" stroke-width="1.3"/>
-              <text x="483" y="80" text-anchor="middle" fill="#A7F3D0" font-size="11" font-weight="700">AI Usage Guard</text>
-              <text x="483" y="98" text-anchor="middle" fill="#94A3B8" font-size="9.5">AiRateLimiter (10/분·100/일)</text>
-              <text x="483" y="114" text-anchor="middle" fill="#94A3B8" font-size="9.5">SHA-256 CoachingCache</text>
+              <rect x="408" y="54" width="150" height="72" rx="8" fill="#1B1F2A" stroke="#38BDF8" stroke-width="1.2"/>
+              <text x="483" y="76" text-anchor="middle" fill="#38BDF8" font-size="11" font-weight="700">AI Usage Guard</text>
+              <text x="483" y="95" text-anchor="middle" fill="#9CA3AF" font-size="9.5">AiRateLimiter (10/분·100/일)</text>
+              <text x="483" y="111" text-anchor="middle" fill="#9CA3AF" font-size="9.5">SHA-256 CoachingCache</text>
 
-              <rect x="238" y="152" width="320" height="82" rx="10" fill="#1F193A" stroke="#A78BFA" stroke-width="1.4"/>
-              <text x="398" y="175" text-anchor="middle" fill="#EDE9FE" font-size="11.5" font-weight="700">Hybrid AI Router + Defensive Parser</text>
-              <text x="398" y="195" text-anchor="middle" fill="#C4B5FD" font-size="10">루틴 JSON → Claude 3.5 Haiku  |  1:1 채팅 → Claude 3.5 Sonnet</text>
-              <text x="398" y="214" text-anchor="middle" fill="#FCA5A5" font-size="10">장애/타임아웃 시 규칙 기반 폴백 즉시 전환 (15ms 이내 · HTTP 500 0건)</text>
+              <rect x="238" y="142" width="320" height="78" rx="8" fill="#1B1F2A" stroke="rgba(255,255,255,0.16)"/>
+              <text x="398" y="165" text-anchor="middle" fill="#F4F5F7" font-size="11.5" font-weight="700">Hybrid AI Router + Defensive Parser</text>
+              <text x="398" y="185" text-anchor="middle" fill="#9CA3AF" font-size="10">루틴 JSON → Claude 3.5 Haiku | 1:1 채팅 → Claude 3.5 Sonnet</text>
+              <text x="398" y="204" text-anchor="middle" fill="#38BDF8" font-size="10">장애 시 규칙 기반 폴백 즉시 전환 (15ms 이내 · HTTP 500 0건)</text>
 
-              <!-- Arrows to Right -->
-              <path d="M578 92 H624" stroke="#60A5FA" stroke-width="2"/>
-              <polygon points="624,87 634,92 624,97" fill="#60A5FA"/>
-              <path d="M578 192 H624" stroke="#A78BFA" stroke-width="2"/>
-              <polygon points="624,187 634,192 624,197" fill="#A78BFA"/>
+              <path d="M578 88 H624" stroke="#9CA3AF" stroke-width="1.6"/>
+              <polygon points="624,83 634,88 624,93" fill="#9CA3AF"/>
+              <path d="M578 180 H624" stroke="#9CA3AF" stroke-width="1.6"/>
+              <polygon points="624,175 634,180 624,185" fill="#9CA3AF"/>
 
-              <!-- DB -->
-              <rect x="636" y="42" width="168" height="96" rx="12" fill="#151C2C" stroke="#60A5FA" stroke-width="1.6"/>
-              <text x="720" y="68" text-anchor="middle" fill="#93C5FD" font-size="11" font-weight="700">SQLAlchemy ORM</text>
-              <text x="720" y="88" text-anchor="middle" fill="#F1F5F9" font-size="11.5" font-weight="700">PostgreSQL / SQLite</text>
-              <text x="720" y="108" text-anchor="middle" fill="#94A3B8" font-size="9.5">DATABASE_URL 환경 전환</text>
-              <text x="720" y="123" text-anchor="middle" fill="#94A3B8" font-size="9.5">user_id 기반 멀티테넌시</text>
+              <rect x="636" y="42" width="168" height="86" rx="10" fill="#13161E" stroke="rgba(255,255,255,0.2)"/>
+              <text x="720" y="66" text-anchor="middle" fill="#9CA3AF" font-size="10" font-weight="700">SQLAlchemy ORM</text>
+              <text x="720" y="86" text-anchor="middle" fill="#F4F5F7" font-size="11.5" font-weight="700">PostgreSQL / SQLite</text>
+              <text x="720" y="106" text-anchor="middle" fill="#9CA3AF" font-size="9.5">user_id 멀티테넌시 격리</text>
 
-              <!-- External AI -->
-              <rect x="636" y="154" width="168" height="84" rx="12" fill="#151C2C" stroke="#F59E0B" stroke-width="1.6"/>
-              <text x="720" y="180" text-anchor="middle" fill="#FCD34D" font-size="11" font-weight="700">MULTI-LLM PROVIDERS</text>
-              <text x="720" y="200" text-anchor="middle" fill="#F1F5F9" font-size="11" font-weight="700">AWS Bedrock / OpenAI</text>
-              <text x="720" y="218" text-anchor="middle" fill="#94A3B8" font-size="9.5">IAM Role 무키 인증 지원</text>
+              <rect x="636" y="144" width="168" height="76" rx="10" fill="#13161E" stroke="rgba(255,255,255,0.2)"/>
+              <text x="720" y="168" text-anchor="middle" fill="#9CA3AF" font-size="10" font-weight="700">MULTI-LLM PROVIDERS</text>
+              <text x="720" y="188" text-anchor="middle" fill="#F4F5F7" font-size="11" font-weight="700">AWS Bedrock / OpenAI</text>
+              <text x="720" y="205" text-anchor="middle" fill="#9CA3AF" font-size="9.5">IAM Role 무키 인증 지원</text>
             </svg>
           </div>
         </article>
 
-        <!-- 04 -->
-        <article id="sec-erd" class="cs-section">
-          <div class="cs-section-num">04 / DB &amp; ERD DESIGN</div>
-          <h2>사용자별 데이터 격리(Multi-tenancy)를 위한 관계형 스키마</h2>
-          <p>
-            모든 운동 기록, 인바디 체성분, 프로필 데이터를 <code>users.id</code> 외래키(FK)로 분리 저장해
-            JWT 인증을 통과한 본인 데이터만 조회·수정·삭제할 수 있도록 설계했습니다.
-          </p>
-          <div class="diagram-wrap">
-            <svg viewBox="0 0 800 185" fill="none" role="img" aria-label="CoachFit 데이터베이스 ERD">
-              <!-- USERS -->
-              <rect x="12" y="24" width="170" height="136" rx="10" fill="#182035" stroke="#7C6CFF" stroke-width="1.8"/>
-              <rect x="12" y="24" width="170" height="30" rx="10" fill="#7C6CFF"/>
-              <text x="97" y="44" text-anchor="middle" fill="#FFFFFF" font-size="11.5" font-weight="800">users</text>
-              <text x="26" y="76" fill="#34D399" font-size="10.5" font-family="monospace">PK id</text>
-              <text x="26" y="96" fill="#E2E8F0" font-size="10.5" font-family="monospace">email (UNIQUE)</text>
-              <text x="26" y="116" fill="#CBD5E1" font-size="10.5" font-family="monospace">password_hash</text>
-              <text x="26" y="136" fill="#94A3B8" font-size="10.5" font-family="monospace">nickname · created_at</text>
-
-              <!-- Connectors -->
-              <path d="M182 54 H222 V42 H242" stroke="#10E5A0" stroke-width="1.5"/>
-              <path d="M182 92 H242" stroke="#10E5A0" stroke-width="1.5"/>
-              <path d="M182 130 H222 V142 H242" stroke="#10E5A0" stroke-width="1.5"/>
-              <text x="206" y="86" fill="#10E5A0" font-size="9.5" font-family="monospace">1:N</text>
-
-              <!-- WORKOUT_RECORDS -->
-              <rect x="244" y="12" width="172" height="160" rx="10" fill="#182035" stroke="#10E5A0" stroke-width="1.5"/>
-              <rect x="244" y="12" width="172" height="28" rx="10" fill="#0F766E"/>
-              <text x="330" y="31" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="800">workout_records</text>
-              <text x="256" y="58" fill="#34D399" font-size="10" font-family="monospace">PK id</text>
-              <text x="256" y="76" fill="#A5B4FC" font-size="10" font-family="monospace">FK user_id (INDEX)</text>
-              <text x="256" y="94" fill="#E2E8F0" font-size="10" font-family="monospace">exercise_name</text>
-              <text x="256" y="112" fill="#CBD5E1" font-size="10" font-family="monospace">sets · reps · weight_kg</text>
-              <text x="256" y="130" fill="#CBD5E1" font-size="10" font-family="monospace">workout_date</text>
-              <text x="256" y="148" fill="#94A3B8" font-size="10" font-family="monospace">memo</text>
-
-              <!-- BODY_METRICS -->
-              <rect x="434" y="12" width="170" height="160" rx="10" fill="#182035" stroke="#60A5FA" stroke-width="1.5"/>
-              <rect x="434" y="12" width="170" height="28" rx="10" fill="#1D4ED8"/>
-              <text x="519" y="31" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="800">body_metrics</text>
-              <text x="446" y="58" fill="#34D399" font-size="10" font-family="monospace">PK id</text>
-              <text x="446" y="76" fill="#A5B4FC" font-size="10" font-family="monospace">FK user_id (1:N)</text>
-              <text x="446" y="94" fill="#E2E8F0" font-size="10" font-family="monospace">weight_kg</text>
-              <text x="446" y="112" fill="#CBD5E1" font-size="10" font-family="monospace">skeletal_muscle_kg</text>
-              <text x="446" y="130" fill="#CBD5E1" font-size="10" font-family="monospace">body_fat_pct</text>
-              <text x="446" y="148" fill="#94A3B8" font-size="10" font-family="monospace">measured_at</text>
-
-              <!-- USER_PROFILES -->
-              <rect x="622" y="12" width="166" height="160" rx="10" fill="#182035" stroke="#F59E0B" stroke-width="1.5"/>
-              <rect x="622" y="12" width="166" height="28" rx="10" fill="#B45309"/>
-              <text x="705" y="31" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="800">user_profiles</text>
-              <text x="634" y="58" fill="#34D399" font-size="10" font-family="monospace">PK id</text>
-              <text x="634" y="76" fill="#A5B4FC" font-size="10" font-family="monospace">FK user_id (1:1)</text>
-              <text x="634" y="94" fill="#E2E8F0" font-size="10" font-family="monospace">height_cm · weight_kg</text>
-              <text x="634" y="112" fill="#CBD5E1" font-size="10" font-family="monospace">experience_level</text>
-              <text x="634" y="130" fill="#CBD5E1" font-size="10" font-family="monospace">goal · target_days</text>
-              <text x="634" y="148" fill="#94A3B8" font-size="10" font-family="monospace">updated_at</text>
-            </svg>
-          </div>
+        <article id="sec-erd" class="cs-block">
+          <div class="cs-label">04 / DB &amp; ERD DESIGN</div>
+          <h2>사용자별 데이터 격리(Multi-tenancy) 관계형 스키마</h2>
+          <p>모든 운동 기록, 인바디 체성분, 프로필 데이터를 <code>users.id</code> 외래키(FK)로 분리 저장해 JWT 인증을 통과한 본인 데이터만 조회·수정·삭제할 수 있습니다.</p>
+          <table class="data-table">
+            <thead>
+              <tr><th>테이블</th><th>핵심 키 및 컬럼</th><th>관계 및 설계 의도</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><code>users</code></td><td><code>PK id</code>, <code>email (UNIQUE)</code>, <code>password_hash</code>, <code>nickname</code></td><td>Bcrypt 단방향 해시 저장 · 계정 식별 기준</td></tr>
+              <tr><td><code>workout_records</code></td><td><code>PK id</code>, <code>FK user_id</code>, <code>exercise_name</code>, <code>sets</code>, <code>reps</code>, <code>weight_kg</code>, <code>workout_date</code></td><td>1:N 관계 · 사용자별 운동 히스토리 및 기간 볼륨 집계</td></tr>
+              <tr><td><code>body_metrics</code></td><td><code>PK id</code>, <code>FK user_id</code>, <code>weight_kg</code>, <code>skeletal_muscle_kg</code>, <code>body_fat_pct</code></td><td>1:N 관계 · 인바디 체성분 추이 그래프 및 AI 컨텍스트 제공</td></tr>
+              <tr><td><code>user_profiles</code></td><td><code>PK id</code>, <code>FK user_id</code>, <code>height_cm</code>, <code>experience_level</code>, <code>goal</code></td><td>1:1 관계 · 개인 목표·경력별 프롬프트/폴백 기준</td></tr>
+            </tbody>
+          </table>
         </article>
 
-        <!-- 05 -->
-        <article id="sec-api" class="cs-section">
-          <div class="cs-section-num">05 / API CONTRACT &amp; AUTH</div>
+        <article id="sec-api" class="cs-block">
+          <div class="cs-label">05 / API CONTRACT &amp; AUTH</div>
           <h2>인증·인가 흐름과 핵심 REST API 계약</h2>
-          <p>
-            비밀번호는 Bcrypt 단방향 솔팅 해시로 저장하고, 로그인 시 발급되는 Stateless JWT Bearer 토큰을 FastAPI 의존성 주입(<code>Depends(get_current_user)</code>)으로 검증합니다.
-          </p>
           <table class="data-table">
             <thead>
               <tr><th>Method &amp; Endpoint</th><th>인증</th><th>역할 및 오류 정책</th></tr>
@@ -264,56 +232,53 @@
             <tbody>
               <tr><td><code>POST /api/auth/register</code> / <code>login</code></td><td>Public</td><td>Bcrypt 해시 저장 · JWT 발급 · 중복 이메일 <code>409</code> / 인증 실패 <code>401</code></td></tr>
               <tr><td><code>POST / GET / PUT / DELETE /api/workouts</code></td><td>Bearer JWT</td><td>사용자별 운동 기록 CRUD · 음수/범위 초과 입력 <code>422</code> 검증</td></tr>
-              <tr><td><code>GET /api/workouts/weekly-stats</code></td><td>Bearer JWT</td><td>요일·주차·월별 누적 볼륨 집계(통계 차트 시각화용)</td></tr>
-              <tr><td><code>POST /api/v1/coaching/generate</code></td><td>Bearer JWT</td><td>RateLimiter 초과 <code>429</code> · 동일 조건 당일 캐시 즉시 반환 · 장애 시 <code>200</code> 폴백</td></tr>
-              <tr><td><code>POST /api/v1/ai/chat</code></td><td>Bearer JWT</td><td>최근 8턴 맥락 + 신체 스펙 기반 1:1 코칭 대화 (Claude 3.5 Sonnet)</td></tr>
+              <tr><td><code>GET /api/workouts/weekly-stats</code></td><td>Bearer JWT</td><td>요일·주차·월별 누적 볼륨 집계 (통계 차트 시각화)</td></tr>
+              <tr><td><code>POST /api/v1/coaching/generate</code></td><td>Bearer JWT</td><td>한도 초과 <code>429</code> · 당일 동일 입력 SHA-256 캐시 반환 · 장애 시 폴백</td></tr>
+              <tr><td><code>POST /api/v1/ai/chat</code></td><td>Bearer JWT</td><td>최근 8턴 대화 맥락 + 신체 스펙 기반 1:1 코칭 (Claude 3.5 Sonnet)</td></tr>
             </tbody>
           </table>
         </article>
 
-        <!-- 06 -->
-        <article id="sec-tradeoff" class="cs-section">
-          <div class="cs-section-num">06 / TECHNICAL DECISIONS &amp; TRADE-OFF</div>
-          <h2>ADR-0004: 폴리글랏 서버 → FastAPI 단일 백엔드 통합</h2>
+        <article id="sec-tradeoff" class="cs-block">
+          <div class="cs-label">06 / TECHNICAL DECISIONS (ADR-0004)</div>
+          <h2>폴리글랏 서버 → FastAPI 단일 백엔드 통합</h2>
           <table class="data-table">
             <thead>
-              <tr><th>검토 대안</th><th>장점</th><th>한계 및 기각/채택 사유</th></tr>
+              <tr><th>검토 대안</th><th>장점</th><th>한계 및 최종 판단</th></tr>
             </thead>
             <tbody>
-              <tr><td><strong>대안 A:</strong> Java(8080) + Python(8000) 유지</td><td>비즈니스 로직과 AI 추론 책임 분리</td><td><strong>기각:</strong> 2인 팀에서 DTO 이중 작성 부담 + 1GB RAM(t2.micro) JVM 동시 구동 시 OOM 위험</td></tr>
-              <tr><td><strong>대안 B:</strong> Java Spring Boot 단일화</td><td>엔터프라이즈 Java 생태계 일원화</td><td><strong>기각:</strong> 프롬프트 엔지니어링·LLM SDK(Bedrock/OpenAI/Gemini) 연동 생산성 저하</td></tr>
-              <tr><td><strong>대안 C:</strong> Python FastAPI + PostgreSQL 단일화</td><td>단일 포트(8000), ~100MB 경량 메모리, Swagger 자동화</td><td><strong>최종 채택:</strong> 1GB EC2 안정 구동, AI 생태계 최적화, 개발 속도 향상</td></tr>
+              <tr><td><strong>대안 A:</strong> Java(8080) + Python(8000) 유지</td><td>비즈니스·AI 서버 책임 분리</td><td><strong>기각:</strong> 2인 팀 DTO 이중 작성 부담 + EC2 1GB RAM에서 JVM OOM 위험</td></tr>
+              <tr><td><strong>대안 B:</strong> Java Spring Boot 단일화</td><td>Java 생태계 일원화</td><td><strong>기각:</strong> LLM 프롬프트 튜닝 및 다중 프로바이더 연동 생산성 저하</td></tr>
+              <tr><td><strong>대안 C:</strong> FastAPI + PostgreSQL 단일화</td><td>단일 포트(8000), ~100MB 경량 메모리</td><td><strong>최종 채택:</strong> 1GB EC2 안정 구동, Swagger 자동화, 개발 속도 향상</td></tr>
             </tbody>
           </table>
         </article>
 
-        <!-- 07 -->
-        <article id="sec-trouble" class="cs-section">
-          <div class="cs-section-num">07 / TROUBLESHOOTING</div>
-          <h2>실제 운영·배포 과정에서 해결한 핵심 트러블슈팅</h2>
-          <div class="four-step">
-            <div class="step-item is-issue">
-              <span class="step-label">ISSUE 01 · CI/CD 504 장애</span>
-              <p>GitHub Actions 배포 중 서드파티 <code>appleboy/drone-ssh</code> 액션 다운로드가 504 오류로 반복 실패.</p>
+        <article id="sec-trouble" class="cs-block">
+          <div class="cs-label">07 / TROUBLESHOOTING</div>
+          <h2>운영·배포 과정에서 해결한 핵심 문제</h2>
+          <div class="two-col">
+            <div class="panel">
+              <h3>CI/CD 서드파티 액션 504 장애 (PR #89)</h3>
+              <ul>
+                <li><strong>증상:</strong> <code>appleboy/drone-ssh</code> 액션 다운로드가 504 오류로 반복 실패</li>
+                <li><strong>해결:</strong> Ubuntu 기본 OpenSSH 직접 배포 + <code>/health</code> 6회 헬스체크 루프 전환(커밋 <code>4fb5e17</code>)</li>
+                <li><strong>검증:</strong> 외부 액션 의존성 제거 및 자동 배포 안정화</li>
+              </ul>
             </div>
-            <div class="step-item is-verify">
-              <span class="step-label">FIX &amp; VERIFY</span>
-              <p>Ubuntu 기본 OpenSSH 직접 배포 + <code>/health</code> 6회 헬스체크 루프로 전환(커밋 <code>4fb5e17</code>)하여 외부 액션 의존성 제거.</p>
-            </div>
-            <div class="step-item is-issue">
-              <span class="step-label">ISSUE 02 · LLM 비용·장애 리스크</span>
-              <p>동일 조건 반복 요청으로 과금 증가 및 API 키 만료·타임아웃 시 500 에러로 코칭 화면이 깨질 위험.</p>
-            </div>
-            <div class="step-item is-verify">
-              <span class="step-label">FIX &amp; VERIFY</span>
-              <p><code>AiRateLimiter</code>(10/분·100/일·서버 300/일) + SHA-256 <code>CoachingCache</code> + 규칙 기반 폴백으로 모든 예외에서 15ms 이내 응답.</p>
+            <div class="panel">
+              <h3>LLM 비용 폭주 및 장애 시 500 에러 위험</h3>
+              <ul>
+                <li><strong>증상:</strong> 반복 요청 시 과금 누적 및 API 키/타임아웃 장애 시 코칭 화면 중단</li>
+                <li><strong>해결:</strong> <code>AiRateLimiter</code> + SHA-256 <code>CoachingCache</code> + 규칙 기반 폴백 구현</li>
+                <li><strong>검증:</strong> 모든 예외 시나리오에서 HTTP 500 없이 15ms 이내 스키마 응답</li>
+              </ul>
             </div>
           </div>
         </article>
 
-        <!-- 08 -->
-        <article id="sec-verify" class="cs-section">
-          <div class="cs-section-num">08 / VALIDATION &amp; VERIFIED EVIDENCE</div>
+        <article id="sec-verify" class="cs-block">
+          <div class="cs-label">08 / VALIDATION &amp; METRICS</div>
           <h2>시나리오별 검증 결과 (KAICTS 2026 논문 표 3 기준)</h2>
           <table class="data-table">
             <thead>
@@ -321,17 +286,16 @@
             </thead>
             <tbody>
               <tr><td>정상 호출 (캐시 미스)</td><td>Haiku(루틴) · Sonnet(채팅) 호출 후 캐시 저장</td><td>유효 JSON 스키마 반환 및 3D 타겟 근육 점등</td></tr>
-              <tr><td>동일 입력 당일 재요청</td><td><code>CoachingCache</code> SHA-256 지문 일치</td><td>LLM API 재호출 없이 즉시 캐시 반환 (비용 0)</td></tr>
+              <tr><td>동일 입력 당일 재요청</td><td><code>CoachingCache</code> SHA-256 지문 일치</td><td>LLM 재호출 없이 즉시 캐시 반환 (비용 0)</td></tr>
               <tr><td>분당/일일 한도 초과</td><td><code>AiRateLimiter</code> 슬라이딩 윈도우 차단</td><td><code>HTTP 429</code> + 사용자 친화적 안내 반환</td></tr>
               <tr><td>API 키 오류 / 타임아웃</td><td>규칙 기반 스마트 폴백 즉시 전환</td><td><strong>HTTP 500 0건 · 15ms 이내</strong> 동일 스키마 응답</td></tr>
             </tbody>
           </table>
         </article>
 
-        <!-- 09 -->
-        <article id="sec-code" class="cs-section">
-          <div class="cs-section-num">09 / CORE CODE SNIPPET</div>
-          <h2>스레드 안전 비용 보호 가드 &amp; SHA-256 지문 캐시 (<code>ai_usage_guard.py</code>)</h2>
+        <article id="sec-code" class="cs-block">
+          <div class="cs-label">09 / CORE CODE SNIPPET</div>
+          <h2>스레드 안전 비용 보호 가드 &amp; 지문 캐시 (<code>ai_usage_guard.py</code>)</h2>
           <pre class="code-block">class AiRateLimiter:
     def check(self, user_id: str) -&gt; Optional[str]:
         per_minute = _env_int("AI_RATE_LIMIT_PER_MINUTE", 10)
@@ -359,23 +323,19 @@ class CoachingCache:
         return hashlib.sha256(raw.encode("utf-8")).hexdigest()</pre>
         </article>
 
-        <!-- 10 -->
-        <article id="sec-retro" class="cs-section">
-          <div class="cs-section-num">10 / KNOWN GAPS &amp; RETROSPECTIVE</div>
+        <article id="sec-retro" class="cs-block">
+          <div class="cs-label">10 / KNOWN GAPS &amp; RETROSPECTIVE</div>
           <h2>명시된 한계(Known Gap)와 다음 개선 방향</h2>
           <p>
             현재 <code>AiRateLimiter</code>와 <code>CoachingCache</code>는 단일 Uvicorn 워커 프로세스 메모리에 저장되어 서버 재시작 시 초기화되며,
-            <code>docs/offline-e2e-test.md</code>에 명시한 것처럼 오프라인 환경에서의 운동 기록 로컬 쓰기 큐(Offline Sync Queue)는 미구현 상태입니다.
-            또한 다중 LLM 공급자 비교 벤치마크(<code>docs/llm-benchmark.md</code>)는 스크립트와 3대 시나리오가 구축되어 있으나 실운영 대규모 표본 측정은 추가 수행이 필요합니다.
-          </p>
-          <p>
-            향후 Redis 외부 저장소 이관으로 멀티 워커 환경에서도 일관된 Rate Limit과 캐시를 유지하고, 로컬 쓰기 큐 및 <code>integration_test/</code> 자동화를 확장할 계획입니다.
+            <code>docs/offline-e2e-test.md</code>에 명시한 것처럼 오프라인 환경에서의 운동 기록 로컬 쓰기 큐는 미구현 상태입니다.
+            향후 Redis 외부 저장소 이관과 오프라인 쓰기 큐·<code>integration_test/</code> 자동화로 확장할 계획입니다.
           </p>
         </article>
 
         <div class="cs-nav-footer">
-          <a href="../index.html#projects" class="btn btn-ghost">← 전체 프로젝트 목록</a>
-          <a href="slay-the-flutter.html" class="btn btn-primary">다음 사례: Slay the Flutter →</a>
+          <a href="../index.html#projects" class="btn btn-outline btn-sm">← 프로젝트 목록</a>
+          <a href="slay-the-flutter.html" class="btn btn-primary btn-sm">다음 사례: Slay the Flutter →</a>
         </div>
       </div>
     </div>
@@ -383,10 +343,15 @@ class CoachingCache:
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div>© 2026 Kang Min-gwon (강민권 · 2022136043). CoachFit Case Study.</div>
-      <div><a href="../index.html">포트폴리오 메인으로 돌아가기</a></div>
+      <div>© 2026 Kang Min Gwon (강민권 · 2022136043) · CoachFit Case Study</div>
+      <div><a href="../index.html">메인으로 돌아가기</a></div>
     </div>
   </footer>
+
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="화면 크게 보기" hidden>
+    <button id="lightboxClose" class="lightbox-close" type="button" aria-label="닫기">✕</button>
+    <img id="lightboxImg" src="" alt="" />
+  </div>
   <script src="../app.js"></script>
 </body>
 </html>
