@@ -81,6 +81,31 @@
     });
   }
 
+  // 3b. Tasteful Micro-Motion: Cursor Spotlight + Hero Metric Count-up
+  if (!reduceMotion && !isFullPageCapture) {
+    document.querySelectorAll('.spotlight-card').forEach((card) => {
+      card.addEventListener('pointermove', (e) => {
+        const rect = card.getBoundingClientRect();
+        card.style.setProperty('--mx', `${e.clientX - rect.left}px`);
+        card.style.setProperty('--my', `${e.clientY - rect.top}px`);
+      });
+    });
+
+    document.querySelectorAll('[data-count]').forEach((el) => {
+      const target = parseInt(el.dataset.count, 10);
+      if (!target) return;
+      const start = performance.now();
+      const duration = 700;
+      function tick(now) {
+        const p = Math.min(1, (now - start) / duration);
+        const eased = 1 - Math.pow(1 - p, 3);
+        el.textContent = Math.round(target * eased).toString();
+        if (p < 1) requestAnimationFrame(tick);
+      }
+      requestAnimationFrame(tick);
+    });
+  }
+
   // 4. Hero Interactive Proof Deck Tabs
   const deckTabs = document.querySelectorAll('.deck-tab');
   const deckPanes = document.querySelectorAll('.deck-pane');
@@ -157,6 +182,7 @@
   const simResetBtn = document.getElementById('simResetBtn');
   const simBadge = document.getElementById('simBadge');
   const simLatency = document.getElementById('simLatency');
+  const simLatBar = document.getElementById('simLatBar');
   const simHash = document.getElementById('simHash');
   const simEngine = document.getElementById('simEngine');
   const sim500 = document.getElementById('sim500');
@@ -190,6 +216,7 @@
         simBadge.classList.add('is-ok');
         simBadge.textContent = 'HTTP 200 · BEDROCK HAIKU';
         simLatency.textContent = 'latency: 642ms · cost: ~$0.0004';
+        if (simLatBar) { simLatBar.style.width = '68%'; simLatBar.style.background = '#4ade80'; }
         simHash.textContent = '8f3a91c4e2…';
         simEngine.textContent = 'claude-3.5-haiku';
         sim500.textContent = '0건 (안정)';
@@ -215,6 +242,7 @@
         simBadge.classList.add('is-cache');
         simBadge.textContent = 'HTTP 200 · SHA-256 CACHE HIT';
         simLatency.textContent = 'latency: 0.4ms · cost: $0.0000';
+        if (simLatBar) { simLatBar.style.width = '4%'; simLatBar.style.background = '#38bdf8'; }
         simHash.textContent = '8f3a91c4 (HIT)';
         simEngine.textContent = 'CoachingCache (RAM)';
         sim500.textContent = '0건 (안정)';
@@ -241,6 +269,7 @@
         simBadge.classList.add('is-limit');
         simBadge.textContent = 'HTTP 429 · TOO MANY REQUESTS';
         simLatency.textContent = 'latency: 0.8ms · cost: $0.0000';
+        if (simLatBar) { simLatBar.style.width = '6%'; simLatBar.style.background = '#f87171'; }
         simHash.textContent = 'blocked_before_llm';
         simEngine.textContent = 'AiRateLimiter (Lock)';
         sim500.textContent = '0건 (선제 차단)';
@@ -260,6 +289,7 @@
         simBadge.classList.add('is-fallback');
         simBadge.textContent = 'HTTP 200 · RULE-BASED FALLBACK';
         simLatency.textContent = 'latency: 11.8ms (<15ms) · HTTP 500: 0';
+        if (simLatBar) { simLatBar.style.width = '14%'; simLatBar.style.background = '#fbbf24'; }
         simHash.textContent = 'fallback_schema_v1';
         simEngine.textContent = 'RuleFallbackEngine';
         sim500.textContent = '0건 (무중단)';

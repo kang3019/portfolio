@@ -59,24 +59,24 @@
     <section id="home" class="hero">
       <div class="container">
         <div class="hero-grid">
-          <div>
-            <div class="hero-badges">
-              <span class="award-pill">★ KAICTS 2026 학술대회 우수상</span>
+          <div class="hero-copy">
+            <div class="hero-badges hero-stagger">
+              <span class="award-pill">★ KAICTS 2026 우수 발표 논문상</span>
               <span class="status-pill"><span class="status-dot" aria-hidden="true"></span>신구대학교 컴퓨터소프트웨어과</span>
             </div>
 
-            <p class="hero-kicker">KANG MIN GWON · FULL-STACK &amp; SYSTEMS DEVELOPER</p>
-            <h1 class="hero-title">
+            <p class="hero-kicker hero-stagger">KANG MIN GWON · FULL-STACK &amp; SYSTEMS DEVELOPER</p>
+            <h1 class="hero-title hero-stagger">
               화면에서 서버까지,<br />
               직접 <span class="accent-word">검증한 제품</span>을 만듭니다.
             </h1>
 
-            <p class="hero-desc">
+            <p class="hero-desc hero-stagger">
               FastAPI 백엔드, Flutter 모바일 앱, Unity 3D 게임까지 제약 조건 안에서 끝까지 돌아가는 구조를 설계합니다.
               실제 앱 구동 영상, 브라우저 플레이어블 게임, 그리고 AI 폴백 시뮬레이터로 바로 확인해 보세요.
             </p>
 
-            <div class="hero-actions">
+            <div class="hero-actions hero-stagger">
               <a href="#projects" class="btn btn-primary">프로젝트 구동 보기 ↓</a>
               <button type="button" class="btn btn-accent js-open-slay">▶ Slay 웹 게임 플레이</button>
               <a href="#ai-guard-lab" class="btn btn-outline">AI 폴백 체험</a>
@@ -84,22 +84,22 @@
 
             <div class="hero-metrics">
               <div class="hero-metric">
-                <strong>KAICTS 우수상</strong>
-                <span>2026 추계학술대회 구두발표</span>
+                <strong>우수 발표 논문상</strong>
+                <span>KAICTS-2026-524호 · 추계학술대회</span>
               </div>
               <div class="hero-metric">
-                <strong>446 Passed</strong>
+                <strong><span data-count="446">446</span> Passed</strong>
                 <span>Slay 자동화 테스트 · 경고 0건</span>
               </div>
               <div class="hero-metric">
-                <strong>122 Commits</strong>
+                <strong><span data-count="122">122</span> Commits</strong>
                 <span>CoachFit 단일화 · PR 96건 참여</span>
               </div>
             </div>
           </div>
 
           <!-- Interactive Proof Deck (No cliché code-editor card) -->
-          <aside class="hero-deck" aria-label="대표 프로젝트 빠른 미리보기">
+          <aside class="hero-deck spotlight-card" aria-label="대표 프로젝트 빠른 미리보기">
             <div class="deck-tabs" role="tablist" aria-label="대표 프로젝트 선택">
               <button type="button" class="deck-tab" role="tab" aria-selected="true" data-deck="coachfit">01 CoachFit</button>
               <button type="button" class="deck-tab" role="tab" aria-selected="false" data-deck="slay">02 Slay (플레이)</button>
@@ -203,7 +203,10 @@
                     </div>
                   </div>
                   <div class="media-pane" data-pane="kaicts">
-                    <img src="assets/media/kaicts_slide1.jpg" alt="KAICTS 2026 추계학술대회 우수상 수상 구두발표 슬라이드" class="zoomable" loading="lazy" />
+                    <div class="phone-pair">
+                      <img src="assets/media/kaicts_award.jpg" alt="KAICTS-2026-524호 우수 발표 논문상 상장" class="phone-shot zoomable" style="border-color:rgba(245,158,11,0.5); background:#fff;" loading="lazy" />
+                      <img src="assets/media/kaicts_slide1.jpg" alt="KAICTS 2026 추계학술대회 구두발표 슬라이드" class="phone-shot zoomable" style="max-width:52%; height:auto; border-radius:10px;" loading="lazy" />
+                    </div>
                   </div>
                 </div>
                 <div class="media-controls">
@@ -211,7 +214,7 @@
                     <button type="button" class="media-tab" role="tab" aria-selected="true" data-target="video">▶ 앱 실구동</button>
                     <button type="button" class="media-tab" role="tab" aria-selected="false" data-target="home">3D 근육맵</button>
                     <button type="button" class="media-tab" role="tab" aria-selected="false" data-target="stats">통계 · AI 코치</button>
-                    <button type="button" class="media-tab" role="tab" aria-selected="false" data-target="kaicts">KAICTS 발표</button>
+                    <button type="button" class="media-tab" role="tab" aria-selected="false" data-target="kaicts">★ 상장 · 발표</button>
                   </div>
                   <span class="media-caption">이미지 클릭 시 확대</span>
                 </div>
@@ -222,7 +225,7 @@
               <div class="project-index">
                 <strong>01</strong>
                 <span>2인 팀 (윤희호, 강민권)</span>
-                <span class="award-chip">★ KAICTS 2026 우수상</span>
+                <span class="award-chip">★ KAICTS 우수 발표 논문상</span>
               </div>
               <h3 class="showcase-title">CoachFit — AI 피트니스 코칭 플랫폼</h3>
               <p class="showcase-summary">
@@ -468,6 +471,7 @@
                 <span id="simBadge" class="http-badge is-ok">HTTP 200 · BEDROCK HAIKU</span>
                 <span id="simLatency" style="color:#9ba5b4;">latency: 642ms · cost: ~$0.0004</span>
               </div>
+              <div class="sim-latency-bar" aria-hidden="true"><i id="simLatBar" style="width:68%;"></i></div>
               <div class="sim-kv">
                 <div><small>CACHE KEY (SHA-256)</small><strong id="simHash">8f3a91c4e2…</strong></div>
                 <div><small>SOURCE ENGINE</small><strong id="simEngine">claude-3.5-haiku</strong></div>
@@ -683,17 +687,20 @@
         </div>
 
         <!-- KAICTS 2026 Award Highlight -->
-        <article class="award-feature" data-reveal>
-          <img src="assets/media/kaicts_slide1.jpg" alt="KAICTS 2026 추계학술대회 우수상 수상 발표 슬라이드" class="award-slide zoomable" loading="lazy" />
+        <article class="award-feature spotlight-card" data-reveal>
+          <div class="award-pair">
+            <img src="assets/media/kaicts_award.jpg" alt="KAICTS-2026-524호 우수 발표 논문상 상장 (클릭 시 확대)" class="award-cert zoomable" loading="lazy" />
+            <img src="assets/media/kaicts_slide1.jpg" alt="KAICTS 2026 추계학술대회 구두발표 슬라이드" class="award-slide zoomable" loading="lazy" />
+          </div>
           <div>
-            <span class="award-pill">★ KAICTS 2026 추계학술대회 우수상 수상</span>
+            <span class="award-pill">★ KAICTS-2026-524호 · 우수 발표 논문상 (Outstanding Paper Award)</span>
             <h3>CoachFit: 생성형 AI와 3D 근육 시각화를 결합한 하이브리드 웨이트 트레이닝 코칭 플랫폼</h3>
             <p>
-              저사양 클라우드(1GB RAM) 단일 백엔드 통합, 작업별 멀티 LLM 라우팅, 3단계 비용 보호 및 15ms 규칙 폴백 아키텍처를
-              구두발표(Oral)로 발표하여 <strong>우수상</strong>을 수상했습니다.
+              (사)한국인공지능융합기술학회 2026 추계학술대회에서 우수한 논문 내용과 발표력으로 세션 좌장단 추천을 받아
+              <strong>우수 발표 논문상(Outstanding Paper Award)</strong>을 수상했습니다. 좌측 상장을 클릭하면 크게 보실 수 있습니다.
             </p>
             <div class="award-meta">
-              윤희호 · 강민권 (지도교수 안해리) · 2026.11.20–21 · 연세대학교 미래캠퍼스
+              발표자: 윤희호 · 강민권 · 안해리(신구대학교) · 2026.11.21 · 연세대학교 미래캠퍼스
             </div>
           </div>
         </article>
@@ -726,8 +733,8 @@
             <li>
               <div class="tl-date">2026. 11</div>
               <div>
-                <div class="tl-title">★ KAICTS 2026 추계학술대회 구두발표(Oral) 우수상</div>
-                <div class="tl-desc">「CoachFit」 공동 저자 발표 및 우수상 수상 (연세대학교 미래캠퍼스)</div>
+                <div class="tl-title">★ KAICTS 2026 추계학술대회 우수 발표 논문상</div>
+                <div class="tl-desc">제 KAICTS-2026-524호 (Outstanding Paper Award) · 「CoachFit」 공동 저자 수상</div>
               </div>
             </li>
             <li>

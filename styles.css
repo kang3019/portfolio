@@ -478,6 +478,70 @@ code {
   background: var(--bg-subtle);
   overflow: hidden;
   min-width: 0;
+  position: relative;
+  transition: border-color 0.25s ease, transform 0.25s ease;
+}
+
+.hero-deck:hover,
+.media-stage:hover,
+.award-feature:hover {
+  border-color: rgba(255, 84, 48, 0.36);
+}
+
+/* Subtle cursor-reactive spotlight (Linear/Codrops feel, zero clutter) */
+.spotlight-card {
+  position: relative;
+}
+
+.spotlight-card::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  border-radius: inherit;
+  opacity: 0;
+  transition: opacity 0.28s ease;
+  background: radial-gradient(360px circle at var(--mx, 50%) var(--my, 50%), rgba(255, 84, 48, 0.1), transparent 65%);
+}
+
+.spotlight-card:hover::after {
+  opacity: 1;
+}
+
+@keyframes paneFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes heroRise {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero-anim .hero-stagger {
+  animation: heroRise 0.65s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.hero-anim .hero-stagger:nth-child(2) { animation-delay: 0.06s; }
+.hero-anim .hero-stagger:nth-child(3) { animation-delay: 0.12s; }
+.hero-anim .hero-stagger:nth-child(4) { animation-delay: 0.18s; }
+.hero-anim .hero-stagger:nth-child(5) { animation-delay: 0.24s; }
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-anim .hero-stagger { animation: none !important; }
+  .spotlight-card::after { display: none !important; }
 }
 
 .deck-tabs {
@@ -523,6 +587,7 @@ code {
 
 .deck-pane.active {
   display: block;
+  animation: paneFadeIn 0.28s ease;
 }
 
 .deck-visual {
@@ -695,6 +760,45 @@ section.band {
   display: flex;
   align-items: center;
   justify-content: center;
+  animation: paneFadeIn 0.25s ease;
+}
+
+.award-pair {
+  display: grid;
+  grid-template-columns: 0.62fr 1fr;
+  gap: 12px;
+  align-items: center;
+}
+
+.award-cert {
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid rgba(245, 158, 11, 0.45);
+  background: #fff;
+  cursor: zoom-in;
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.32);
+  transition: transform 0.22s ease;
+}
+
+.award-cert:hover,
+.award-slide:hover {
+  transform: translateY(-2px);
+}
+
+.sim-latency-bar {
+  height: 5px;
+  border-radius: 99px;
+  background: rgba(255, 255, 255, 0.08);
+  overflow: hidden;
+}
+
+.sim-latency-bar > i {
+  display: block;
+  height: 100%;
+  width: 68%;
+  background: #4ade80;
+  border-radius: 99px;
+  transition: width 0.38s cubic-bezier(0.22, 1, 0.36, 1), background 0.25s ease;
 }
 
 .media-pane > video,
@@ -1351,6 +1455,7 @@ section.band-contrast {
 
 .eng-panel.active {
   display: block;
+  animation: paneFadeIn 0.28s ease;
 }
 
 .eng-panel-head {
