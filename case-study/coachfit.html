@@ -9,12 +9,13 @@
   <link rel="stylesheet" href="../styles.css" />
 </head>
 <body>
+  <div id="scrollProgress" class="scroll-progress" aria-hidden="true"></div>
   <a href="#main-content" class="skip-link">본문 바로가기</a>
 
   <header class="site-header">
     <div class="container header-inner">
       <a href="../index.html" class="brand">
-        <span class="brand-mono">KM</span>
+        <span class="brand-mark">KM</span>
         <span>Kang Min Gwon</span>
       </a>
       <nav aria-label="상세 페이지 메뉴">
@@ -49,6 +50,7 @@
         </p>
 
         <div class="hero-actions">
+          <a href="../index.html#ai-guard-lab" class="btn btn-accent btn-sm">⚡ AI 폴백 시뮬레이터 체험</a>
           <a href="https://github.com/kang3019/coach-fit" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">GitHub 저장소 ↗</a>
           <a href="https://kang3019.github.io/coach-fit/" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">문서 포털 ↗</a>
           <a href="../index.html#projects" class="btn btn-outline btn-sm">← 프로젝트 목록</a>
@@ -58,7 +60,7 @@
           <div><span>TEAM</span><strong>2인 팀 (윤희호, 강민권)</strong></div>
           <div><span>MY CONTRIBUTION</span><strong>강민권 122커밋 / PR 96건 참여</strong></div>
           <div><span>STACK</span><strong>FastAPI · Flutter · PostgreSQL · Bedrock</strong></div>
-          <div><span>ACHIEVEMENT</span><strong>KAICTS 2026 구두발표(Oral) 논문</strong></div>
+          <div><span>ACHIEVEMENT</span><strong>★ KAICTS 2026 추계학술대회 우수상</strong></div>
         </div>
       </div>
     </section>
@@ -88,7 +90,20 @@
           <div class="media-stage" style="margin-top:14px;">
             <div class="media-viewport">
               <div class="media-pane active" data-pane="video">
-                <video src="../assets/media/coachfit-demo.mp4" poster="../assets/media/coachfit_poster.jpg" autoplay muted loop playsinline controls preload="metadata"></video>
+                <div class="phone-stage-wrap">
+                  <div class="phone-bezel">
+                    <video src="../assets/media/coachfit-phone.mp4" poster="../assets/media/coachfit_home.jpg" autoplay muted loop playsinline controls preload="metadata"></video>
+                  </div>
+                  <div class="phone-stage-side">
+                    <span class="phone-stage-badge">★ KAICTS 2026 우수상</span>
+                    <h4>실제 배포 모바일 앱<br />풀스크린 시연</h4>
+                    <ul>
+                      <li>컨디션 체크인 &amp; 맞춤형 루틴 생성</li>
+                      <li>앞·뒷면 3D 근육 해부도 실시간 점등</li>
+                      <li>세트 기록 · 자동 휴식 타이머 · 3개월 통계</li>
+                    </ul>
+                  </div>
+                </div>
               </div>
               <div class="media-pane" data-pane="home">
                 <div class="phone-pair">
@@ -102,12 +117,16 @@
                   <img src="../assets/media/coachfit_chat.jpg" alt="CoachFit AI 1:1 코칭 채팅" class="phone-shot zoomable" />
                 </div>
               </div>
+              <div class="media-pane" data-pane="kaicts">
+                <img src="../assets/media/kaicts_slide1.jpg" alt="KAICTS 2026 추계학술대회 우수상 발표 슬라이드" class="zoomable" />
+              </div>
             </div>
             <div class="media-controls">
               <div class="media-tabs" role="tablist">
-                <button type="button" class="media-tab" role="tab" aria-selected="true" data-target="video">▶ 구동 영상</button>
+                <button type="button" class="media-tab" role="tab" aria-selected="true" data-target="video">▶ 앱 실구동</button>
                 <button type="button" class="media-tab" role="tab" aria-selected="false" data-target="home">홈 · 3D 근육맵</button>
                 <button type="button" class="media-tab" role="tab" aria-selected="false" data-target="stats">통계 · AI 코칭</button>
+                <button type="button" class="media-tab" role="tab" aria-selected="false" data-target="kaicts">KAICTS 발표</button>
               </div>
               <span class="media-caption">이미지 클릭 시 크게 보기</span>
             </div>

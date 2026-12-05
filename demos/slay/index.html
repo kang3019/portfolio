@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <!--
+    If you are serving your web app in a path other than the root, change the
+    href value below to reflect the base path you are serving from.
+
+    The path provided below has to start and end with a slash "/" in order for
+    it to work correctly.
+
+    For more details:
+    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
+
+    This is a placeholder for base href that will be replaced by the value of
+    the `--base-href` argument provided to `flutter build`.
+  -->
+  <base href="./">
+
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="description" content="Slay the Flutter — 강민권의 Flutter 4계층 아키텍처 덱빌딩 로그라이크 플레이어블 웹 데모">
+
+  <!-- iOS meta tags & icons -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="Slay the Flutter">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png"/>
+
+  <title>Slay the Flutter — Playable Web Demo</title>
+  <link rel="manifest" href="manifest.json">
+  <style>
+    html, body { margin: 0; padding: 0; width: 100%; height: 100%; background: #0c0d12; color: #f4f5f7; font-family: -apple-system, BlinkMacSystemFont, 'Malgun Gothic', sans-serif; overflow: hidden; }
+    .boot-loader { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; background: #0c0d12; z-index: 1; }
+    .boot-spin { width: 34px; height: 34px; border: 3px solid rgba(255,255,255,0.12); border-top-color: #ff5c35; border-radius: 50%; animation: sp 0.8s linear infinite; }
+    @keyframes sp { to { transform: rotate(360deg); } }
+    .boot-loader p { margin: 0; font-size: 13px; color: #9ca3af; }
+  </style>
+</head>
+<body>
+  <div class="boot-loader" id="bootLoader">
+    <div class="boot-spin"></div>
+    <strong>Slay the Flutter</strong>
+    <p>Flutter Web 엔진(CanvasKit)을 불러오는 중입니다...</p>
+  </div>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
